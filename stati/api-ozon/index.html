@@ -1,0 +1,422 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Озон API для селлера: ключ, роли и выгрузка без программиста</title>
+<meta name="description" content="Озон API без программиста: где получить ключ и Client ID, какую роль дать, что выгружать (заказы, остатки, цены, отчёты) и как подключить таблицу.">
+<link rel="canonical" href="https://www.aiseller.space/stati/api-ozon/">
+<meta property="og:type" content="article">
+<meta property="og:url" content="https://www.aiseller.space/stati/api-ozon/">
+<meta property="og:title" content="Озон API для селлера: ключ, роли и выгрузка без программиста">
+<meta property="og:description" content="Озон API без программиста: где получить ключ и Client ID, какую роль дать, что выгружать (заказы, остатки, цены, отчёты) и как подключить таблицу.">
+<meta property="og:locale" content="ru_RU">
+<meta property="og:site_name" content="ИИ для селлеров маркетплейсов">
+<meta property="og:image" content="https://www.aiseller.space/stati/api-ozon/og.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="stylesheet" href="/fonts.css">
+<link rel="stylesheet" href="/style.css">
+<link rel="stylesheet" href="/stati/stati.css">
+<script type="application/ld+json">
+{
+ "@context": "https://schema.org",
+ "@graph": [
+  {
+   "@type": "Article",
+   "@id": "https://www.aiseller.space/stati/api-ozon/#article",
+   "headline": "Озон API для селлера: ключ, роли и выгрузка без программиста",
+   "description": "Озон API без программиста: где получить ключ и Client ID, какую роль дать, что выгружать (заказы, остатки, цены, отчёты) и как подключить таблицу.",
+   "inLanguage": "ru",
+   "url": "https://www.aiseller.space/stati/api-ozon/",
+   "mainEntityOfPage": "https://www.aiseller.space/stati/api-ozon/",
+   "image": "https://www.aiseller.space/stati/api-ozon/og.png",
+   "datePublished": "2026-12-06",
+   "dateModified": "2026-12-06",
+   "author": {
+    "@id": "https://www.aiseller.space/#roman"
+   },
+   "publisher": {
+    "@id": "https://www.aiseller.space/#roman"
+   },
+   "keywords": "озон api",
+   "citation": [
+    "https://seller-edu.ozon.ru/libra/api-ozon/how-to-api",
+    "https://seller-edu.ozon.ru/libra/api-ozon/external-api",
+    "https://docs.ozon.ru/api/seller/",
+    "https://docs.ozon.ru/api/seller/#tag/ReviewAPI",
+    "https://t.me/s/OzonSellerAPI",
+    "https://developers.google.com/apps-script/reference/url-fetch/url-fetch-app",
+    "https://developers.google.com/apps-script/reference/properties/properties-service"
+   ]
+  },
+  {
+   "@type": "BreadcrumbList",
+   "itemListElement": [
+    {
+     "@type": "ListItem",
+     "position": 1,
+     "name": "Главная",
+     "item": "https://www.aiseller.space/"
+    },
+    {
+     "@type": "ListItem",
+     "position": 2,
+     "name": "Статьи",
+     "item": "https://www.aiseller.space/stati/"
+    },
+    {
+     "@type": "ListItem",
+     "position": 3,
+     "name": "Озон API для селлера: ключ, роли и выгрузка без программиста",
+     "item": "https://www.aiseller.space/stati/api-ozon/"
+    }
+   ]
+  },
+  {
+   "@type": "Person",
+   "@id": "https://www.aiseller.space/#roman",
+   "name": "Роман Воробьёв",
+   "url": "https://www.aiseller.space/avtor/",
+   "jobTitle": "Селлер Ozon и Wildberries, внедряет ИИ для селлеров",
+   "knowsAbout": [
+    "Wildberries",
+    "Ozon",
+    "Яндекс Маркет",
+    "нейросети для селлеров",
+    "Seller API",
+    "ИИ-агенты",
+    "Telegram-боты"
+   ],
+   "sameAs": [
+    "https://t.me/FirstonOzon",
+    "https://t.me/sellersmafia"
+   ]
+  },
+  {
+   "@type": "FAQPage",
+   "mainEntity": [
+    {
+     "@type": "Question",
+     "name": "Где в кабинете Ozon найти Client ID и API-ключ?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "В «Настройки → Seller API». Там же генерируется ключ и выбирается его роль."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "Для второго магазина нужен отдельный ключ?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Да. У каждого магазина свой Client ID, ключ создаётся в настройках именно этого магазина."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "Какую роль дать сервису аналитики?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Admin read only, то есть только чтение. Если сервис просит больше, спросите, что именно он будет менять."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "Ключ перестал работать, хотя ничего не меняли. Почему?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Первое, что стоит проверить, — срок: с 3 сентября 2026 года ключи действуют 3 месяца. Второе — не отключил ли Ozon метод, на котором работает ваш сервис или скрипт."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "Можно ли через API Ozon получить историю остатков?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Нет, API отдаёт только текущие остатки. Историю собирают сами: снимают остатки раз в день и хранят в таблице."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "Можно ли отвечать на отзывы через API Ozon?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Только с подпиской «Управление отзывами» или Premium Pro. Без неё методы отзывов не работают. Варианты без API — в статье «Ответ на отзыв нейросетью»."
+     }
+    }
+   ]
+  }
+ ]
+}
+</script>
+<!-- Yandex.Metrika counter -->
+<script type="text/javascript">
+(function(m,e,t,r,i,k,a){
+m[i]=m[i]||function(){(m[i].a=m[i].a||[]).push(arguments)};
+m[i].l=1*new Date();
+for (var j = 0; j < document.scripts.length; j++) {if (document.scripts[j].src === r) { return; }}
+k=e.createElement(t),a=e.getElementsByTagName(t)[0],k.async=1,k.src=r,a.parentNode.insertBefore(k,a)
+})(window, document,'script','https://mc.yandex.ru/metrika/tag.js?id=113669934', 'ym');
+
+ym(113669934, 'init', {ssr:true, webvisor:true, clickmap:true, ecommerce:"dataLayer", referrer: document.referrer, url: location.href, accurateTrackBounce:true, trackLinks:true});
+</script>
+<noscript><div><img src="https://mc.yandex.ru/watch/113669934" style="position:absolute; left:-9999px;" alt="" /></div></noscript>
+<!-- /Yandex.Metrika counter -->
+</head>
+<body>
+<div class="grid-bg"></div>
+<div class="layer">
+<header class="hdr">
+  <div class="hdr-in">
+    <a href="/" class="logo"><span class="dot"></span><span><span class="hl">ai</span>seller</span></a>
+    <nav class="nav">
+      <div class="only-wide"><div class="nav-links">
+        <a href="/stati/">Статьи</a><a href="/kurs/">Курс</a><a href="/">Сообщество</a>
+      </div></div>
+      <a href="/#napisat" class="btn btn-sm">Написать</a>
+    </nav>
+  </div>
+</header>
+<main class="st"><article class="st-in"><nav class="kroshki"><a href="/">Главная</a> / <a href="/stati/">Статьи</a></nav><p class="st-meta"><a href="/avtor/">Роман Воробьёв</a> · проверено 06.12.2026</p><h1>Озон API для селлера: ключ, права и что выгружать без программиста</h1>
+<p>Озон API (Ozon Seller API) — это официальный вход в ваш кабинет для программ. Через него таблица, сервис или ИИ-агент сами забирают заказы, остатки, цены и начисления. Ключ создаётся в кабинете: «Настройки → Seller API → Сгенерировать ключ». В запросах вместе с ним всегда передаётся Client ID магазина. Код писать не обязательно: ключ можно отдать готовому сервису. Если нужна своя выгрузка, хватит Google-таблицы и одного короткого скрипта.</p>
+<h2>Коротко</h2>
+<ul>
+<li>Где взять: «Настройки → Seller API». Там же лежит Client ID. У каждого магазина свой Client ID и свои ключи.</li>
+<li>При создании ключа выбирается роль: она решает, какие методы ему доступны. Для таблиц и аналитики хватает роли «только чтение».</li>
+<li>С 3 сентября 2026 года новые ключи действуют 3 месяца, бывшие бессрочные тоже получили срок в 3 месяца. Ключ, выпущенный в начале сентября, к декабрю уже истёк.</li>
+<li>Через API можно выгрузить заказы FBO и FBS, остатки, цены, начисления и часть аналитики. Реклама идёт через отдельный Performance API.</li>
+<li>Безопасность: отдельный ключ под каждый сервис, минимум прав, ограничение по IP-адресам, ключ не держать в ячейке таблицы.</li>
+</ul>
+<p>Если вам нужна общая картина API сразу по двум площадкам, с токенами WB и лимитами, она есть в статье <a href="/stati/api-ozon-wb/">«API Озон и WB для селлера»</a>. Здесь — только Ozon, но подробнее: права, выгрузки и подключение.</p>
+<h2>Где получить API-ключ Озон и Client ID</h2>
+<p>По <a href="https://seller-edu.ozon.ru/libra/api-ozon/how-to-api" target="_blank" rel="noopener">Базе знаний Ozon</a>:</p>
+<ol>
+<li>В правом верхнем углу кабинета откройте «Настройки».</li>
+<li>Перейдите в раздел «Seller API» и нажмите «Сгенерировать ключ».</li>
+<li>Впишите название. Пишите понятно, кому выдаёте ключ: «Таблица остатков», «Сервис аналитики Х». Так потом сразу видно, какой ключ отзывать.</li>
+<li>Выберите роль, то есть уровень доступа.</li>
+<li>Нажмите «Сгенерировать» и сразу сохраните ключ в менеджер паролей. Сервисы-интеграторы в своих инструкциях предупреждают, что полностью ключ показывается только один раз.</li>
+</ol>
+<p>Client ID — это номер вашего магазина для API. Он виден в том же разделе. Ключ без Client ID не работает: в каждом запросе передаются оба значения, в заголовках <code>Client-Id</code> и <code>Api-Key</code>.</p>
+<p>Если у вас несколько магазинов, переключитесь на нужный и создайте ключ в его настройках. В чатах селлеров на этот вопрос отвечают одинаково: у каждого магазина свой Client ID и свой ключ, общего на все магазины нет.</p>
+<p><strong>Про срок.</strong> По Базе знаний Ozon и каналу обновлений Ozon Seller API, с 3 сентября 2026 года новые ключи создаются на 3 месяца, а бывшие бессрочные тоже получили срок в 3 месяца. Ключи, выпущенные раньше на 6 месяцев, работают до своей даты, но перевыпустить их можно уже только на 3 месяца. Дату окончания видно в кабинете, а в API — в поле <code>expires_at</code> метода <code>/v1/roles</code>. Простое правило: поставьте напоминание за неделю до конца срока. Выпустите новый ключ, впишите его в сервис или таблицу и только потом удалите старый. Иначе однажды утром выгрузка молча вернёт пустоту.</p>
+<h2>Какие права дать ключу</h2>
+<p>Роль — главное решение при выдаче ключа. Ozon пишет, что роль ограничивает набор методов, доступных ключу. Полного официального списка ролей с методами я в открытом доступе не нашёл. Названия ниже взяты из инструкций сервисов, которые подключаются к Ozon. В одной из них перечислено почти 30 ролей, у многих есть вариант «read-only», то есть только чтение: Product read-only, Posting FBS read-only и другие. Точный набор проверяйте в форме генерации ключа в своём кабинете.</p>
+<table>
+<thead>
+<tr>
+<th>Роль</th>
+<th>Что даёт</th>
+<th>Кому давать</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Admin read only</td>
+<td>чтение всех данных без права что-то менять</td>
+<td>таблица, сервис аналитики, ИИ-агент на старте</td>
+</tr>
+<tr>
+<td>Product</td>
+<td>работа с карточками товаров: создание, обновление</td>
+<td>сервис контента, загрузка товаров</td>
+</tr>
+<tr>
+<td>Warehouse</td>
+<td>склады</td>
+<td>сервисы, которые обновляют остатки FBS</td>
+</tr>
+<tr>
+<td>Posting FBS</td>
+<td>заказы FBS: список, сборка, статусы</td>
+<td>программа для сборки заказов</td>
+</tr>
+<tr>
+<td>Admin</td>
+<td>всё, включая изменения</td>
+<td>только своей проверенной системе</td>
+</tr>
+</tbody>
+</table>
+<p>Как выбирать:</p>
+<ul>
+<li><strong>Нужно только смотреть</strong> (отчёты, аналитика, сводки) — Admin read only.</li>
+<li><strong>Нужно менять</strong> (остатки, цены, сборка заказов) — узкие роли под задачу. Так советуют и сами сервисы: для работы с FBS один из них просит Posting FBS, Product и Warehouse и прямо пишет не включать Admin read only.</li>
+<li><strong>Полный Admin</strong> чужому сервису — только если без него никак и вы понимаете, что именно он будет менять.</li>
+</ul>
+<p>Отдельно: «только чтение» не значит «безопасно». Через такой ключ видны ваши обороты, товары, цены и начисления. В чатах селлеров предупреждают: незнакомым ботам из личных сообщений, например «ловцам слотов», ключ Seller API не давать вовсе. Даже ключ только на чтение.</p>
+<h2>Что можно выгрузить через Озон API</h2>
+<p>Ozon регулярно выпускает новые версии методов и отключает старые. Поэтому номера версий проверяйте в <a href="https://docs.ozon.ru/api/seller/" target="_blank" rel="noopener">документации Ozon Seller API</a> в день, когда подключаете. Что там есть по задачам:</p>
+<table>
+<thead>
+<tr>
+<th>Что нужно селлеру</th>
+<th>Что даёт API</th>
+<th>Важная оговорка</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Заказы</td>
+<td>списки отправлений FBO и FBS с датами, товарами и ценами</td>
+<td>по ним же восстанавливают историю продаж</td>
+</tr>
+<tr>
+<td>Остатки</td>
+<td>текущие остатки по складам (<code>/v1/analytics/stocks</code>) и обновление остатков FBS</td>
+<td>истории остатков нет, только «сейчас»</td>
+</tr>
+<tr>
+<td>Цены</td>
+<td>цены товаров и их обновление</td>
+<td>цены теперь связаны с акциями, проверьте, что меняете</td>
+</tr>
+<tr>
+<td>Деньги</td>
+<td>начисления по отправлениям и по дням (<code>/v1/finance/accrual/…</code>)</td>
+<td>старый список транзакций Ozon отключил 8 сентября 2026</td>
+</tr>
+<tr>
+<td>Аналитика</td>
+<td><code>/v1/analytics/data</code>: заказано на сумму и заказано штук</td>
+<td>без Premium Plus или Premium Pro — только эти две метрики, за 3 месяца и до 50 запросов в сутки</td>
+</tr>
+<tr>
+<td>Отзывы</td>
+<td>список, ответы</td>
+<td>только с подпиской «Управление отзывами» или Premium Pro</td>
+</tr>
+<tr>
+<td>Реклама</td>
+<td>отдельный Performance API</td>
+<td>свой ключ в «Настройки → Performance API»</td>
+</tr>
+</tbody>
+</table>
+<p>Источники: <a href="https://docs.ozon.ru/api/seller/" target="_blank" rel="noopener">документация Ozon Seller API</a>, <a href="https://seller-edu.ozon.ru/libra/api-ozon/external-api" target="_blank" rel="noopener">Начало работы с Performance API</a>. Подробнее про отчёты в самом кабинете — в статье <a href="/stati/analitika-ozon/">«Аналитика Озон»</a>.</p>
+<p>Две вещи, на которых спотыкаются чаще всего:</p>
+<ul>
+<li><strong>История остатков.</strong> В чатах отвечают прямо: API отдаёт только текущие остатки. Хотите динамику — снимайте остатки раз в день и храните у себя. Продажи за прошлые месяцы восстанавливают из списков отправлений.</li>
+<li><strong>Остатки на FBO</strong> обновлять не нужно. Их учитывает сам Ozon. Самая большая экономия от API — на FBS и realFBS, где товар лежит у вас. Про учёт без 1С есть отдельный разбор: <a href="/stati/uchet-ostatkov-bez-1s/">«Учёт остатков ФБС без 1С»</a>.</li>
+</ul>
+<h2>Озон API документация: как в ней не утонуть</h2>
+<p>Документация живёт на <a href="https://docs.ozon.ru/api/seller/" target="_blank" rel="noopener">docs.ozon.ru/api/seller</a>. По Базе знаний Ozon, методы можно попробовать прямо там: вписываете Client ID и API Key и отправляете запрос. Есть и коллекция для Postman — программы, в которой запросы отправляют без кода.</p>
+<p>Как читать документацию селлеру без опыта:</p>
+<ol>
+<li>Ищите не метод, а задачу: «остатки», «отправления FBS», «начисления».</li>
+<li>Смотрите на версию в адресе (<code>/v1/</code>, <code>/v3/</code>, <code>/v4/</code>). Если у одного метода есть несколько версий, берите самую новую. Старые Ozon постепенно отключает.</li>
+<li>Ошибка <code>obsolete method cannot be used</code> значит, что метод устарел и уже отключён. В чате разработчиков её ловили даже с ключом, у которого все нужные роли: дело было не в ключе, а в старой версии метода.</li>
+<li>Ошибка 429 — слишком много запросов. Не долбите повторами: подождите и сократите частоту.</li>
+</ol>
+<p>Новости API Ozon публикует на dev.ozon.ru, их же дублирует Telegram-канал <a href="https://t.me/s/OzonSellerAPI" target="_blank" rel="noopener">Ozon Seller API</a>. Если у вас своя интеграция, подпишитесь: там заранее объявляют об отключении методов.</p>
+<h2>Как подключить Google-таблицу: минимальный пример</h2>
+<p>Самый простой путь — готовый сервис или коннектор, который сам просит Client ID и ключ. Если хотите свою таблицу без подписок, понадобится один скрипт. Писать его с нуля не нужно: его можно скопировать или попросить нейросеть адаптировать.</p>
+<ol>
+<li>Откройте Google-таблицу, в меню выберите «Расширения → Apps Script».</li>
+<li>В настройках проекта, в блоке «Свойства скрипта», добавьте <code>OZON_CLIENT_ID</code> и <code>OZON_API_KEY</code>. Так ключ хранится в скрипте, а не в ячейке, которую увидит любой, кому вы откроете таблицу.</li>
+<li>Вставьте код и запустите функцию. При первом запуске Google попросит разрешения.</li>
+</ol>
+<p><code>javascript
+function ozonZakazy() {
+  const p = PropertiesService.getScriptProperties();
+  const otvet = UrlFetchApp.fetch('&lt;https://api-seller.ozon.ru/v1/analytics/data'&gt;, {
+    method: 'post',
+    contentType: 'application/json',
+    headers: {
+      'Client-Id': p.getProperty('OZON_CLIENT_ID'),
+      'Api-Key': p.getProperty('OZON_API_KEY')
+    },
+    payload: JSON.stringify({
+      date_from: '2026-11-01',
+      date_to: '2026-11-30',
+      metrics: ['revenue', 'ordered_units'],
+      dimension: ['day'],
+      limit: 1000
+    }),
+    muteHttpExceptions: true
+  });
+  if (otvet.getResponseCode() !== 200) throw new Error(otvet.getContentText());
+  const stroki = JSON.parse(otvet.getContentText()).result.data;
+  const list = SpreadsheetApp.getActiveSheet();
+  list.clear().appendRow(['День', 'Заказано на сумму', 'Заказано штук']);
+  stroki.forEach(s =&gt; list.appendRow([s.dimensions[0].id, s.metrics[0], s.metrics[1]]));
+}</code></p>
+<p>Скрипт забирает заказы по дням за ноябрь и кладёт их в лист. Запустить по расписанию можно через «Триггеры» в Apps Script, например раз в сутки. Под лимит в 50 запросов на этот метод это укладывается с запасом. Названия полей ответа сверьте с документацией при первом запуске. Если Ozon обновит метод, поправить придётся одну строку.</p>
+<p>Честная оговорка. Скрипт выполняется на серверах Google, а не на вашем компьютере. У меня с сервера за пределами России запросы к <code>api-seller.ozon.ru</code> просто не проходят: соединение висит до таймаута. В чатах разработчиков жалуются на то же самое с арендованных серверов. Если скрипт падает на соединении, а не с ошибкой ключа, дело в сети. Тогда остаются готовый сервис или выгрузка с компьютера в России.</p>
+<h2>Как подключить ИИ-агента к API Ozon</h2>
+<p>ИИ-агент — это программа на основе нейросети, которая понимает задачу словами и сама вызывает нужные методы API. Вы пишете «какие товары на FBS закончатся за неделю», а агент забирает остатки и заказы и отвечает таблицей. Подробно про агентов — в статье <a href="/stati/ii-agent-dlya-sellera/">«ИИ-агент для селлера»</a>.</p>
+<p>Я подключаю ИИ-агентов на Claude к кабинету Ozon через API. Порядок у меня всегда один:</p>
+<ol>
+<li><strong>Старт — ключ только на чтение.</strong> Агент неделю делает сводки и отвечает на вопросы. Вы проверяете его цифры по кабинету.</li>
+<li><strong>Запись — узкой ролью и с подтверждением.</strong> Если агенту нужно менять цены или остатки, он готовит изменения, а нажимает «да» человек.</li>
+<li><strong>Отдельный ключ для агента</strong> с понятным названием, чтобы его можно было отозвать за минуту и ничего больше не сломать.</li>
+</ol>
+<p>Где нейросеть помогает без всякого агента: написать или поправить скрипт для таблицы, объяснить ошибку из ответа API, найти нужный метод в документации.</p>
+<p>Где она подводит:</p>
+<ul>
+<li><strong>Путает версии методов.</strong> Модели учились на старой документации и уверенно предлагают отключённые методы. В одном из чатов селлер писал, что ChatGPT и Codex долго искали метод истории остатков. Не нашли, потому что такого метода нет. Сверяйте любой метод с docs.ozon.ru.</li>
+<li><strong>Не обходит лимиты и подписки.</strong> Без Premium Plus или Premium Pro агент не увидит воронку. Без подписки на отзывы не ответит на них через API.</li>
+<li><strong>Не отвечает за деньги.</strong> Изменение цены по API сразу влияет на участие в акциях. Решение о цене остаётся за человеком.</li>
+</ul>
+<h2>Что спрашивают про API Ozon в чатах селлеров</h2>
+<p>Мы читаем около 200 Telegram-чатов селлеров. С 22 сентября по 4 декабря 2026 года там задали около 70 разных вопросов про Seller API Ozon. Три четверти пришлись на чат разработчиков Ozon, остальное — на обычные селлерские чаты. Что болит:</p>
+<ol>
+<li><strong>Устаревшие методы.</strong> «Ключ с нужными ролями возвращает obsolete method», «метод списка FBS не отдаёт сегодняшние заказы», «ловлю 429». На 429 при получении заказов в чате посоветовали перейти на новую версию метода.</li>
+<li><strong>Цены и акции.</strong> Это самая горячая тема осени: селлер ставит цену через API, а товар сам заходит в бустинг или выходит из него. Спрашивают, где теперь взять цену без скидки.</li>
+<li><strong>Маркировка FBS.</strong> Какие права нужны ключу, чтобы привязать КИЗ к заказу, и почему одной привязки мало. Подробно — в статье <a href="/stati/kiz-fbs-avtomaticheski/">«Честный знак на Озон FBS»</a>.</li>
+<li><strong>Безопасность и доверие.</strong> «Стоит ли доверить подключение API-ключа?», «кому можно дать ключ?». Ответ в чатах: только проверенному сервису и с минимальными правами.</li>
+<li><strong>Куда выгружать.</strong> На вопрос «куда выгрузить данные из API» в чатах чаще всего отвечают: самое бюджетное — Google Таблицы.</li>
+</ol>
+<aside class="st-kurs"><p class="st-kurs-t">Курс «ИИ для селлеров»</p><p>Если хочется не читать про ИИ, а настроить его под свой магазин, — у меня есть курс для владельцев магазинов на Wildberries и Ozon. Без программирования, по шагам: подключаем ИИ к данным вашего кабинета и разбираем задачи вроде той, что в этой статье.</p><p><a class="btn" href="/kurs/">Подробнее о курсе</a></p></aside>
+<h2>Частые вопросы</h2>
+<p><strong>Где в кабинете Ozon найти Client ID и API-ключ?</strong>
+В «Настройки → Seller API». Там же генерируется ключ и выбирается его роль.</p>
+<p><strong>Для второго магазина нужен отдельный ключ?</strong>
+Да. У каждого магазина свой Client ID, ключ создаётся в настройках именно этого магазина.</p>
+<p><strong>Какую роль дать сервису аналитики?</strong>
+Admin read only, то есть только чтение. Если сервис просит больше, спросите, что именно он будет менять.</p>
+<p><strong>Ключ перестал работать, хотя ничего не меняли. Почему?</strong>
+Первое, что стоит проверить, — срок: с 3 сентября 2026 года ключи действуют 3 месяца. Второе — не отключил ли Ozon метод, на котором работает ваш сервис или скрипт.</p>
+<p><strong>Можно ли через API Ozon получить историю остатков?</strong>
+Нет, API отдаёт только текущие остатки. Историю собирают сами: снимают остатки раз в день и хранят в таблице.</p>
+<p><strong>Можно ли отвечать на отзывы через API Ozon?</strong>
+Только с подпиской «Управление отзывами» или Premium Pro. Без неё методы отзывов не работают. Варианты без API — в статье <a href="/stati/otvety-na-otzyvy-nejroset/">«Ответ на отзыв нейросетью»</a>.</p>
+<h2>Об авторе</h2>
+<p>Я Роман Воробьёв, 8 лет продаю на Wildberries и Ozon, подключаю ИИ к кабинету Ozon по API, собираю агентов на Claude и Telegram-ботов. Разбираем такие задачи в клубе селлеров «СИИстема» (aiseller.space). С нуля — вводный курс «ИИ для селлеров» (aiseller.space/kurs).</p>
+<h2>Читайте также</h2>
+<ul>
+<li><a href="/stati/api-ozon-wb/">API Озон и WB для селлера: что автоматизировать без программиста</a></li>
+<li><a href="/stati/uchet-ostatkov-bez-1s/">Учет остатков ФБС без 1С: склад, фулфилмент, WB и Ozon в таблице</a></li>
+<li><a href="/stati/usn-dlya-sellera/">УСН на маркетплейсе: с какой суммы селлер платит налог</a></li>
+<li><a href="/stati/analitika-ozon/">Аналитика Озон: что есть бесплатно в кабинете и что смотреть</a></li>
+</ul>
+<h2>Источники</h2>
+<p>Дата проверки — 06.12.2026.</p>
+<ul>
+<li>Начало работы с Seller API, База знаний Ozon — <a href="https://seller-edu.ozon.ru/libra/api-ozon/how-to-api" target="_blank" rel="noopener">https://seller-edu.ozon.ru/libra/api-ozon/how-to-api</a></li>
+<li>Начало работы с Performance API, База знаний Ozon — <a href="https://seller-edu.ozon.ru/libra/api-ozon/external-api" target="_blank" rel="noopener">https://seller-edu.ozon.ru/libra/api-ozon/external-api</a></li>
+<li>Документация Ozon Seller API — <a href="https://docs.ozon.ru/api/seller/" target="_blank" rel="noopener">https://docs.ozon.ru/api/seller/</a></li>
+<li>Ozon Seller API. Отзывы (доступ по подписке) — <a href="https://docs.ozon.ru/api/seller/#tag/ReviewAPI" target="_blank" rel="noopener">https://docs.ozon.ru/api/seller/#tag/ReviewAPI</a></li>
+<li>Telegram-канал Ozon Seller API notification: срок ключей, отключение методов — <a href="https://t.me/s/OzonSellerAPI" target="_blank" rel="noopener">https://t.me/s/OzonSellerAPI</a></li>
+<li>API-ключ Ozon: роли (инструкция интегратора POPSO) — <a href="https://popso.ru/wiki/ozon-api-key" target="_blank" rel="noopener">https://popso.ru/wiki/ozon-api-key</a></li>
+<li>Как сделать API-ключ для FBS на Ozon (инструкция интегратора Нитроселлер) — <a href="https://nitroseller.ru/pomosh/integracii/ozon-fbs-api-key" target="_blank" rel="noopener">https://nitroseller.ru/pomosh/integracii/ozon-fbs-api-key</a></li>
+<li>Google Apps Script: UrlFetchApp — <a href="https://developers.google.com/apps-script/reference/url-fetch/url-fetch-app" target="_blank" rel="noopener">https://developers.google.com/apps-script/reference/url-fetch/url-fetch-app</a></li>
+<li>Google Apps Script: PropertiesService — <a href="https://developers.google.com/apps-script/reference/properties/properties-service" target="_blank" rel="noopener">https://developers.google.com/apps-script/reference/properties/properties-service</a></li>
+</ul></article></main>
+<footer class="ftr">
+  <div class="ftr-in">
+    <div class="ftr-links">
+      <a href="/stati/">Статьи</a>
+      <a href="/avtor/">Об авторе</a>
+      <a href="/kurs/">Курс «ИИ для селлеров»</a>
+      <a href="/">Сообщество «СИИстема»</a>
+      <a href="https://t.me/FirstonOzon" target="_blank" rel="noopener">Канал «Системный гуманИИст»</a>
+      <a href="https://t.me/sellersmafia" target="_blank" rel="noopener">Мафклуб предпринимателей</a>
+    </div>
+    <small>Роман Воробьёв · ИИ для селлеров маркетплейсов</small>
+  </div>
+</footer>
+</div>
+</body>
+</html>
