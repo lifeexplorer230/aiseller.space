@@ -1,0 +1,433 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Ценообразование на маркетплейсах: формула цены и акции без минуса</title>
+<meta name="description" content="Ценообразование на маркетплейсах: формула цены от себестоимости, пример для WB и Ozon, предельная цена Ozon с 1 декабря и скидка в акции без минуса.">
+<link rel="canonical" href="https://www.aiseller.space/stati/cenoobrazovanie-na-marketplejsah/">
+<meta property="og:type" content="article">
+<meta property="og:url" content="https://www.aiseller.space/stati/cenoobrazovanie-na-marketplejsah/">
+<meta property="og:title" content="Ценообразование на маркетплейсах: формула цены и акции без минуса">
+<meta property="og:description" content="Ценообразование на маркетплейсах: формула цены от себестоимости, пример для WB и Ozon, предельная цена Ozon с 1 декабря и скидка в акции без минуса.">
+<meta property="og:locale" content="ru_RU">
+<meta property="og:site_name" content="ИИ для селлеров маркетплейсов">
+<meta property="og:image" content="https://www.aiseller.space/stati/cenoobrazovanie-na-marketplejsah/og.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="stylesheet" href="/fonts.css">
+<link rel="stylesheet" href="/style.css">
+<link rel="stylesheet" href="/stati/stati.css">
+<script type="application/ld+json">
+{
+ "@context": "https://schema.org",
+ "@graph": [
+  {
+   "@type": "Article",
+   "@id": "https://www.aiseller.space/stati/cenoobrazovanie-na-marketplejsah/#article",
+   "headline": "Ценообразование на маркетплейсах: формула цены и акции без минуса",
+   "description": "Ценообразование на маркетплейсах: формула цены от себестоимости, пример для WB и Ozon, предельная цена Ozon с 1 декабря и скидка в акции без минуса.",
+   "inLanguage": "ru",
+   "url": "https://www.aiseller.space/stati/cenoobrazovanie-na-marketplejsah/",
+   "mainEntityOfPage": "https://www.aiseller.space/stati/cenoobrazovanie-na-marketplejsah/",
+   "image": "https://www.aiseller.space/stati/cenoobrazovanie-na-marketplejsah/og.png",
+   "datePublished": "2026-12-12",
+   "dateModified": "2026-12-12",
+   "author": {
+    "@id": "https://www.aiseller.space/#roman"
+   },
+   "publisher": {
+    "@id": "https://www.aiseller.space/#roman"
+   },
+   "keywords": "ценообразование на маркетплейсах",
+   "citation": [
+    "https://seller.wildberries.ru/instructions/ru/ru/material/how-to-set-price-and-discount",
+    "https://seller.wildberries.ru/instructions/ru/ru/material/profit-calculator",
+    "https://seller.wildberries.ru/instructions/ru/ru/material/how-to-set-minimal-price-and-block-auto-promotions",
+    "https://seller.wildberries.ru/instructions/ru/ru/material/price-reporting-and-calculations",
+    "https://seller.wildberries.ru/instructions/ru/ru/material/calculating-remuneration-rules-and-fbs-acceptance-procedure",
+    "https://seller-edu.ozon.ru/libra/commissions-tariffs/commissions-tariffs-ozon/komissii-tovary-uslugi",
+    "https://seller.ozon.ru/media/news/obnovim-poryadok-nashih-raschyotov/",
+    "https://seller.ozon.ru/media/news/s-1-dekabrja-schitaem-uslugi-po-novomu/",
+    "https://seller.ozon.ru/media/news/v-zakazakh-pokazhem-tsenu-realizatsii/",
+    "https://seller.ozon.ru/media/news/obnovili-nazvaniya-dlya-cen-i-skidok-v-lichnom-kabinete/",
+    "https://seller-edu.ozon.ru/docs/prices/regional-price.html"
+   ]
+  },
+  {
+   "@type": "BreadcrumbList",
+   "itemListElement": [
+    {
+     "@type": "ListItem",
+     "position": 1,
+     "name": "Главная",
+     "item": "https://www.aiseller.space/"
+    },
+    {
+     "@type": "ListItem",
+     "position": 2,
+     "name": "Статьи",
+     "item": "https://www.aiseller.space/stati/"
+    },
+    {
+     "@type": "ListItem",
+     "position": 3,
+     "name": "Ценообразование на маркетплейсах: формула цены и акции без минуса",
+     "item": "https://www.aiseller.space/stati/cenoobrazovanie-na-marketplejsah/"
+    }
+   ]
+  },
+  {
+   "@type": "Person",
+   "@id": "https://www.aiseller.space/#roman",
+   "name": "Роман Воробьёв",
+   "url": "https://www.aiseller.space/avtor/",
+   "jobTitle": "Селлер Ozon и Wildberries, внедряет ИИ для селлеров",
+   "knowsAbout": [
+    "Wildberries",
+    "Ozon",
+    "Яндекс Маркет",
+    "нейросети для селлеров",
+    "Seller API",
+    "ИИ-агенты",
+    "Telegram-боты"
+   ],
+   "sameAs": [
+    "https://t.me/FirstonOzon",
+    "https://t.me/sellersmafia"
+   ]
+  },
+  {
+   "@type": "FAQPage",
+   "mainEntity": [
+    {
+     "@type": "Question",
+     "name": "Как рассчитать цену товара для маркетплейса?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Цена = (себестоимость + логистика + хранение) / (1 − комиссия − эквайринг − ДРР − налог − маржа). Проценты пишите долями. Потом проверьте результат построчно, как в таблице выше."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "Хватит ли себестоимости ×2 или ×3?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Не обязательно. При комиссии 30%, рекламе и налоге ×2 от себестоимости легко уходит в ноль, особенно у дешёвого товара с дорогой логистикой. Считайте по формуле, а не по множителю."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "От какой цены считать юнит-экономику на Ozon после 1 декабря?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "От предельной цены: тариф за продажу считается от неё. Дополнительную скидку для покупателя Ozon вычитает из своей платы, пока она не больше вашего тарифа. Заказы, где скидка больше тарифа, сверяйте по начислениям."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "Какую скидку можно дать в акции, чтобы не уйти в минус?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Не больше 1 − цена безубыточности / текущая цена. При цене 1 390 ₽ и безубыточности 982 ₽ — около 29%. Саму цену безубыточности заранее внесите в минимальную цену на WB или в «Ограничение для акций и стратегий» на Ozon."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "Нужна ли платная консультация по ценообразованию на маркетплейсах?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Сначала соберите свои цифры: себестоимость, фактическую логистику на выкуп, ДРР и налог. Без них консультант посчитает то же, что и бесплатный калькулятор. С ними половина вопросов решается формулой из этой статьи."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "Ozon сам меняет мою предельную цену?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "По новости Ozon — нет, её задаёте вы. Меняется цена на сайте: в неё входят акции, скидки площадки и региональные коэффициенты. Если цена «уехала», проверьте автодобавление в акции и бустинги."
+     }
+    }
+   ]
+  }
+ ]
+}
+</script>
+<!-- Yandex.Metrika counter -->
+<script type="text/javascript">
+(function(m,e,t,r,i,k,a){
+m[i]=m[i]||function(){(m[i].a=m[i].a||[]).push(arguments)};
+m[i].l=1*new Date();
+for (var j = 0; j < document.scripts.length; j++) {if (document.scripts[j].src === r) { return; }}
+k=e.createElement(t),a=e.getElementsByTagName(t)[0],k.async=1,k.src=r,a.parentNode.insertBefore(k,a)
+})(window, document,'script','https://mc.yandex.ru/metrika/tag.js?id=113669934', 'ym');
+
+ym(113669934, 'init', {ssr:true, webvisor:true, clickmap:true, ecommerce:"dataLayer", referrer: document.referrer, url: location.href, accurateTrackBounce:true, trackLinks:true});
+</script>
+<noscript><div><img src="https://mc.yandex.ru/watch/113669934" style="position:absolute; left:-9999px;" alt="" /></div></noscript>
+<!-- /Yandex.Metrika counter -->
+</head>
+<body>
+<div class="grid-bg"></div>
+<div class="layer">
+<header class="hdr">
+  <div class="hdr-in">
+    <a href="/" class="logo"><span class="dot"></span><span><span class="hl">ai</span>seller</span></a>
+    <nav class="nav">
+      <div class="only-wide"><div class="nav-links">
+        <a href="/stati/">Статьи</a><a href="/kurs/">Курс</a><a href="/">Сообщество</a>
+      </div></div>
+      <a href="/#napisat" class="btn btn-sm">Написать</a>
+    </nav>
+  </div>
+</header>
+<main class="st"><article class="st-in"><nav class="kroshki"><a href="/">Главная</a> / <a href="/stati/">Статьи</a></nav><p class="st-meta"><a href="/avtor/">Роман Воробьёв</a> · проверено 12.12.2026</p><h1>Ценообразование на маркетплейсах: как поставить цену и не уйти в минус</h1>
+<p>Цену на маркетплейсе считают от себестоимости. Сложить расходы и добавить наценку не получится: комиссия, платёжные услуги, реклама и налог берутся процентом от самой цены. Поэтому рабочая формула такая: <strong>цена = (себестоимость + расходы в рублях) / (1 − все проценты − желаемая маржа)</strong>. По этой же формуле при нулевой марже выходит минимальная цена. Ниже неё товар нельзя пускать ни в акцию, ни в автоакцию. На Ozon с 1 декабря 2026 года вы по-прежнему ставите «предельную цену», а скидку для покупателя площадка теперь учитывает прямо в плате за продажу.</p>
+<h2>Коротко</h2>
+<ul>
+<li>Расходы делятся на два вида: рублёвые (закупка, логистика, хранение, упаковка) и процентные (комиссия, эквайринг, реклама, налог). Процентные растут и падают вместе с ценой, рублёвые нет.</li>
+<li>Формула цены: (себестоимость + рубли) / (1 − проценты − маржа). Подставьте маржу 0 — получите цену безубыточности, то есть минимальную цену.</li>
+<li>Максимальная скидка в акции = 1 − цена безубыточности / ваша цена. В нашем примере это 29%. Скидка больше — продажа в минус.</li>
+<li>На WB комиссия считается от вашей цены со скидкой продавца. Скидка WB за его счёт (СПП) вашу выплату не уменьшает.</li>
+<li>На Ozon предельную цену задаёте вы. Дополнительную скидку для покупателя с 1 декабря 2026 года Ozon вычитает из своей платы за продажу (<a href="https://seller.ozon.ru/media/news/s-1-dekabrja-schitaem-uslugi-po-novomu/" target="_blank" rel="noopener">новость Ozon</a>).</li>
+</ul>
+<h2>Из чего складывается цена товара на маркетплейсе</h2>
+<p>Весь расчёт держится на одном делении: какие расходы фиксированы в рублях, а какие зависят от цены.</p>
+<table>
+<thead>
+<tr>
+<th>Статья</th>
+<th>Как ведёт себя</th>
+<th>Где взять цифру</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Себестоимость: закупка, доставка до склада, упаковка, маркировка</td>
+<td>рубли, от цены не зависят</td>
+<td>ваш учёт</td>
+</tr>
+<tr>
+<td>Логистика с учётом невыкупов</td>
+<td>рубли на одну продажу</td>
+<td>тарифы площадки, детализация отчёта</td>
+</tr>
+<tr>
+<td>Хранение на проданную штуку</td>
+<td>рубли</td>
+<td>отчёт по хранению</td>
+</tr>
+<tr>
+<td>Комиссия (вознаграждение) площадки</td>
+<td>% от цены</td>
+<td>WB: «Тарифы», Ozon: «Комиссии и тарифы»</td>
+</tr>
+<tr>
+<td>Платёжные услуги, эквайринг</td>
+<td>%</td>
+<td>детализация прошлых продаж</td>
+</tr>
+<tr>
+<td>Реклама</td>
+<td>% через ДРР (долю рекламных расходов от выручки)</td>
+<td>статистика продвижения</td>
+</tr>
+<tr>
+<td>Налог</td>
+<td>% (на УСН «Доходы» — от выручки)</td>
+<td>ваш режим, бухгалтер</td>
+</tr>
+</tbody>
+</table>
+<p>Логистику считайте на выкуп, а не на заказ: за невыкупленный товар вы платите дорогу туда и обратно. Как это делается на Ozon, разобрано в статье <a href="/stati/yunit-ekonomika-ozon/">Калькулятор Озон селлер: юнит-экономика одной продажи</a>.</p>
+<h2>Формула цены: как посчитать от нужной маржи</h2>
+<p>Частая ошибка — «себестоимость плюс все расходы плюс 20% сверху». Комиссия 30% берётся не от себестоимости, а от итоговой цены. Цену вы подняли — комиссия выросла тоже. Поэтому все проценты уходят в знаменатель:</p>
+<p><strong>Цена = (себестоимость + рублёвые расходы) / (1 − комиссия − эквайринг − ДРР − налог − маржа)</strong></p>
+<p>Все проценты пишутся долями: 30% = 0,30.</p>
+<p>Пример на <strong>условных цифрах</strong>. Свои ставки берите из кабинета.</p>
+<ul>
+<li>Себестоимость — 400 ₽.</li>
+<li>Логистика на одну продажу с учётом невыкупов — 120 ₽, хранение на проданную штуку — 10 ₽.</li>
+<li>Комиссия — 30%, платёжные услуги — 2%, ДРР — 8%, налог — 6%.</li>
+<li>Желаемая маржа — 15%.</li>
+</ul>
+<p>Сумма процентов с маржой — 61%. Цена = (400 + 130) / (1 − 0,61) = 530 / 0,39 ≈ 1 359 ₽. Округляем до 1 390 ₽ и проверяем:</p>
+<table>
+<thead>
+<tr>
+<th>Строка</th>
+<th>Расчёт</th>
+<th>Сумма</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Цена</td>
+<td></td>
+<td>1 390 ₽</td>
+</tr>
+<tr>
+<td>Комиссия 30%</td>
+<td>1 390 × 0,30</td>
+<td>−417 ₽</td>
+</tr>
+<tr>
+<td>Платёжные услуги 2%</td>
+<td>1 390 × 0,02</td>
+<td>−28 ₽</td>
+</tr>
+<tr>
+<td>Реклама, ДРР 8%</td>
+<td>1 390 × 0,08</td>
+<td>−111 ₽</td>
+</tr>
+<tr>
+<td>Налог 6%</td>
+<td>1 390 × 0,06</td>
+<td>−83 ₽</td>
+</tr>
+<tr>
+<td>Логистика и хранение</td>
+<td></td>
+<td>−130 ₽</td>
+</tr>
+<tr>
+<td>Себестоимость</td>
+<td></td>
+<td>−400 ₽</td>
+</tr>
+<tr>
+<td><strong>Прибыль с продажи</strong></td>
+<td></td>
+<td><strong>221 ₽ (15,9%)</strong></td>
+</tr>
+</tbody>
+</table>
+<p>Чем маржа отличается от наценки и почему наценка 100% даёт всего 50% до расходов площадки, разобрано в статье <a href="/stati/marzhinalnost-tovara/">Маржинальность товара на маркетплейсе</a>.</p>
+<h3>Минимальная цена: ниже неё — только в минус</h3>
+<p>Поставьте в формулу маржу 0: 530 / (1 − 0,46) ≈ 982 ₽. Это цена безубыточности. Её стоит записать для каждого артикула заранее, ещё до первой акции. На WB это значение для «минимальной цены» в автоакциях, на Ozon — для поля «Ограничение для акций и стратегий».</p>
+<h2>Скидки и акции: сколько можно уступить</h2>
+<p>Скидка режет цену, а рублёвые расходы остаются прежними. Поэтому маржа тает быстрее, чем кажется. Тот же товар за 1 390 ₽:</p>
+<table>
+<thead>
+<tr>
+<th>Скидка в акции</th>
+<th>Цена</th>
+<th>Прибыль с продажи</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>0%</td>
+<td>1 390 ₽</td>
+<td>221 ₽ (15,9%)</td>
+</tr>
+<tr>
+<td>20%</td>
+<td>1 112 ₽</td>
+<td>70 ₽ (6,3%)</td>
+</tr>
+<tr>
+<td>30%</td>
+<td>973 ₽</td>
+<td>−5 ₽</td>
+</tr>
+</tbody>
+</table>
+<p>Предел скидки: 1 − 982 / 1 390 ≈ 29%. Акция со скидкой 30% и глубже — это доплата за продажу из своего кармана. Если в акции вы урежете рекламу, ДРР станет меньше и предел сдвинется. Пересчитайте его со своим ДРР.</p>
+<h3>Цена до скидки и скидка продавца на WB</h3>
+<p>В разделе «Цены и скидки» WB вы задаёте «Цену продавца до скидки» и «Скидку продавца». «Цену со скидкой» кабинет считает сам. Менять цены можно вручную, Excel-шаблоном или через API (<a href="https://seller.wildberries.ru/instructions/ru/ru/material/how-to-set-price-and-discount" target="_blank" rel="noopener">справка WB</a>). Если цена заметно ниже, чем у конкурентов в категории, кабинет покажет предупреждение «Низкая цена».</p>
+<p>Что важно для расчёта:</p>
+<ul>
+<li>По оферте вознаграждение WB считается от розничной цены со скидками продавца на момент заказа, включая скидки в акциях и автоакциях (п. 5.1 и 12.2, <a href="https://seller.wildberries.ru/instructions/ru/ru/material/price-reporting-and-calculations" target="_blank" rel="noopener">раздел 5 оферты</a>).</li>
+<li>Скидку WB (СПП), скидку при оплате WB Кошельком и скидку для WB Клуба покупатель видит в карточке. Скидку для WB Клуба устанавливаете вы. Скидку WB площадка даёт за свой счёт, и вашу выплату она не уменьшает. Подробно — в статье <a href="/stati/spp-wildberries/">СПП Вайлдберриз</a>.</li>
+<li>Защита от автоакций — минимальная цена и блокировка скидок через Excel-шаблон «Минимальные цены и блокировки для автоакций». Работают они только для автоакций, на обычные акции не влияют (<a href="https://seller.wildberries.ru/instructions/ru/ru/material/how-to-set-minimal-price-and-block-auto-promotions" target="_blank" rel="noopener">справка WB</a>). Ловушки этой настройки собраны в статье <a href="/stati/avtoakcii-wildberries/">Как выйти из автоакции ВБ</a>.</li>
+</ul>
+<h2>Ozon с 1 декабря 2026: предельная цена и цена реализации</h2>
+<p>На Ozon теперь три цены, и в чатах их постоянно путают.</p>
+<ul>
+<li><strong>Предельная цена</strong> — её ставите вы. По новости Ozon, площадка её не определяет и сама не меняет. Это верхняя граница: выше неё цена на сайте не поднимается (<a href="https://seller.ozon.ru/media/news/obnovili-nazvaniya-dlya-cen-i-skidok-v-lichnom-kabinete/" target="_blank" rel="noopener">новые названия цен в кабинете</a>).</li>
+<li><strong>Цена на сайте</strong> — то, что покупатель видит в карточке, со всеми акциями и дополнительными скидками.</li>
+<li><strong>Цена реализации</strong> — сколько покупатель реально заплатил. С 3 декабря 2026 года Ozon показывает её в «Заказах» в столбце «Оплачено покупателем» (<a href="https://seller.ozon.ru/media/news/v-zakazakh-pokazhem-tsenu-realizatsii/" target="_blank" rel="noopener">новость Ozon</a>). Предельная цена в деталях заказа осталась как «сумма для расчёта тарифа».</li>
+</ul>
+<p>Что поменялось в деньгах. Раньше разницу между вашей ценой и ценой для покупателя Ozon проводил через баллы за скидки. С 1 декабря баллов нет, а дополнительная скидка вычитается прямо из платы за продажу. Пример самого Ozon: предельная цена 4 000 ₽, ставка 52%, скидка для покупателя 50%. Покупатель платит 2 000 ₽, плата за продажу — 4 000 × (52% − 50%) = 80 ₽. В итоге вам остаётся 1 920 ₽, ровно столько же, сколько при продаже за 4 000 ₽ без скидки. Если скидка больше вашей ставки, плата за продажу — 1% от предельного тарифа: в примере Ozon это 20,80 ₽. Ставки в «Комиссиях и тарифах» Ozon не менял и заявляет, что доход продавца не изменится (<a href="https://seller.ozon.ru/media/news/s-1-dekabrja-schitaem-uslugi-po-novomu/" target="_blank" rel="noopener">новость Ozon</a>).</p>
+<p>На нашем товаре при ставке 30%: предельная цена 1 390 ₽, тариф 417 ₽. Ozon дал покупателю скидку 20% (278 ₽). Покупатель платит 1 112 ₽, плата за продажу 1 390 × (30% − 20%) = 139 ₽, после неё вам остаётся 973 ₽. Без скидки было бы 1 390 − 417 = 973 ₽.</p>
+<p>Отсюда практический вывод: <strong>юнит-экономику на Ozon считайте от предельной цены</strong>, а скидку площадки — тратой Ozon, пока она не больше вашего тарифа. Ниже три оговорки.</p>
+<ol>
+<li><strong>Скидка больше тарифа.</strong> Тогда плата за продажу падает до 1%, но из новости Ozon не ясно, компенсируют ли вам остаток. В чатах на этом и спотыкаются: «предельная 300 ₽, покупатель оплатил 198 ₽, вознаграждение Ozon −1 ₽». Сверяйте такие заказы по «Детализации начислений» и уточните в базе знаний Ozon.</li>
+<li><strong>Региональные коэффициенты.</strong> Ozon добавляет их к вашей цене в зависимости от расстояния до склада. По справке, на вашу выплату они не влияют (<a href="https://seller-edu.ozon.ru/docs/prices/regional-price.html" target="_blank" rel="noopener">региональные коэффициенты цены</a>). Поэтому один товар во Владивостоке и в Москве покупают по разной цене.</li>
+<li><strong>Товары до 300 ₽.</strong> До 300 ₽ в большинстве категорий действуют пониженные ставки: 17% до 100 ₽ и 23% от 101 до 300 ₽ (<a href="https://seller-edu.ozon.ru/libra/commissions-tariffs/commissions-tariffs-ozon/komissii-tovary-uslugi" target="_blank" rel="noopener">база знаний Ozon</a>). По какой цене Ozon определяет этот порог после 1 декабря, в официальных новостях не сказано — уточните в базе знаний Ozon.</li>
+</ol>
+<p>С какой суммы платить налог после отмены баллов, решайте с бухгалтером. Разбор писем ФНС — в статье <a href="/stati/usn-dlya-sellera/">УСН на маркетплейсе</a>.</p>
+<h2>Что спрашивают про цены в чатах селлеров</h2>
+<p>Мы собираем вопросы селлеров из Telegram-чатов, в нашей базе их больше 200. С 11 ноября по 11 декабря 2026 года в них задали 101 разный вопрос со словами «предельная цена». 71 из них пришёлся на 1–11 декабря — после запуска новой схемы Ozon. В 15 вопросах спрашивают прямо: от какой цены считать, от предельной или от цены реализации.</p>
+<p>Чаще всего путаются вот в чём:</p>
+<ol>
+<li><strong>«Покупатель заплатил в разы меньше моей цены».</strong> «Предельная 1 550 ₽, а заказ пришёл за 72 ₽», «предельная 790 ₽, покупатель оплатил 283 ₽». Это скидка Ozon за свой счёт. Свой результат проверяйте не по столбцу «Оплачено покупателем», а по начислениям заказа.</li>
+<li><strong>Ответы в чатах противоречат друг другу.</strong> Одни пишут «считайте от предельной», другие — «от реализованной суммы», третьи советуют делить предельную цену на 2. Последнее в тех же чатах назвали мифом. Официальная логика выше: тариф идёт от предельной цены, скидку площадка вычитает из своей платы.</li>
+<li><strong>Цена «сама» ниже, чем ставили.</strong> Почти всегда причина — автодобавление в акции и бустинги. В чатах советуют выключить автодобавление в карточке и заполнить «Ограничение для акций и стратегий». На WB есть своя версия этой боли: «товар продаётся по 61–74 ₽, ниже себестоимости, хотя запрет на снижение цены стоит».</li>
+</ol>
+<p>Хорошо, что формулу из этой статьи в чатах тоже дают. На вопрос «как считать минимальную цену» 4 декабря ответили так: себестоимость плюс логистика, делённые на единицу минус комиссия, налог и желаемая маржа. Проценты простым сложением рублей не учесть.</p>
+<h2>Где помогает ИИ и автоматизация: пересчёт цен по всему ассортименту</h2>
+<p>Пересчитать один товар на калькуляторе легко. Сто артикулов после каждого изменения тарифа — уже работа на вечер. Здесь автоматизация окупается.</p>
+<ul>
+<li><strong>Таблица за вечер.</strong> Дайте ИИ-ассистенту столбцы: артикул, себестоимость, логистика, хранение, комиссия, эквайринг, ДРР, налог, целевая маржа. Попросите формулы для цены, цены безубыточности и предельной скидки в акции. Каждую формулу можно проверить глазами. Ставки вставляйте свои из кабинета: свежих тарифов нейросеть не знает и легко их выдумает.</li>
+<li><strong>Бесплатные калькуляторы площадок.</strong> У WB есть «Аналитика → Калькулятор прибыли». В нём есть поля для себестоимости, доли продвижения, налога и доли выкупа, а результат выгружается в Excel. WB сам называет расчёт примерным и советует для окончательной оценки финансовые отчёты (<a href="https://seller.wildberries.ru/instructions/ru/ru/material/profit-calculator" target="_blank" rel="noopener">справка WB</a>). У Ozon свой калькулятор, о нём — в статье про <a href="/stati/yunit-ekonomika-ozon/">юнит-экономику Озон</a>.</li>
+<li><strong>Ежедневная сверка по API.</strong> API — это доступ программы к данным кабинета без ручных выгрузок. У WB для цен есть категория токена «Цены и скидки», у Ozon — методы цен и финансовых операций. Я собираю ИИ-агентов на Claude и подключаю ИИ к кабинету Ozon по API. Для такой задачи агент может раз в день забирать цены и вчерашние начисления и сравнивать их с ценой безубыточности. В Telegram приходит список: где цена в акции ниже порога, где плата за продажу не сходится с расчётом. Как выдать токен без лишних прав — в статье <a href="/stati/api-ozon-wb/">API Озон и WB для селлера</a>.</li>
+</ul>
+<p>Менять цены такому агенту лучше не давать: решение «выйти из акции или остаться» должен принимать человек. Чего ИИ не сделает: не узнает вашу себестоимость, не угадает алгоритм скидок Ozon и не заменит закрытый отчёт о реализации.</p>
+<aside class="st-kurs"><p class="st-kurs-t">Курс «ИИ для селлеров»</p><p>Если хочется не читать про ИИ, а настроить его под свой магазин, — у меня есть курс для владельцев магазинов на Wildberries и Ozon. Без программирования, по шагам: подключаем ИИ к данным вашего кабинета и разбираем задачи вроде той, что в этой статье.</p><p><a class="btn" href="/kurs/">Подробнее о курсе</a></p></aside>
+<h2>Частые вопросы</h2>
+<p><strong>Как рассчитать цену товара для маркетплейса?</strong>
+Цена = (себестоимость + логистика + хранение) / (1 − комиссия − эквайринг − ДРР − налог − маржа). Проценты пишите долями. Потом проверьте результат построчно, как в таблице выше.</p>
+<p><strong>Хватит ли себестоимости ×2 или ×3?</strong>
+Не обязательно. При комиссии 30%, рекламе и налоге ×2 от себестоимости легко уходит в ноль, особенно у дешёвого товара с дорогой логистикой. Считайте по формуле, а не по множителю.</p>
+<p><strong>От какой цены считать юнит-экономику на Ozon после 1 декабря?</strong>
+От предельной цены: тариф за продажу считается от неё. Дополнительную скидку для покупателя Ozon вычитает из своей платы, пока она не больше вашего тарифа. Заказы, где скидка больше тарифа, сверяйте по начислениям.</p>
+<p><strong>Какую скидку можно дать в акции, чтобы не уйти в минус?</strong>
+Не больше 1 − цена безубыточности / текущая цена. При цене 1 390 ₽ и безубыточности 982 ₽ — около 29%. Саму цену безубыточности заранее внесите в минимальную цену на WB или в «Ограничение для акций и стратегий» на Ozon.</p>
+<p><strong>Нужна ли платная консультация по ценообразованию на маркетплейсах?</strong>
+Сначала соберите свои цифры: себестоимость, фактическую логистику на выкуп, ДРР и налог. Без них консультант посчитает то же, что и бесплатный калькулятор. С ними половина вопросов решается формулой из этой статьи.</p>
+<p><strong>Ozon сам меняет мою предельную цену?</strong>
+По новости Ozon — нет, её задаёте вы. Меняется цена на сайте: в неё входят акции, скидки площадки и региональные коэффициенты. Если цена «уехала», проверьте автодобавление в акции и бустинги.</p>
+<h2>Об авторе</h2>
+<p>Я Роман Воробьёв, 8 лет продаю на Wildberries и Ozon, собираю ИИ-агентов на Claude и подключаю ИИ к кабинету Ozon через API. Расчёт цен по всему ассортименту и автоматическую сверку начислений разбираем в клубе селлеров «СИИстема» (aiseller.space). С нуля — вводный курс «ИИ для селлеров» (aiseller.space/kurs).</p>
+<h2>Читайте также</h2>
+<ul>
+<li><a href="/stati/avtoakcii-wildberries/">Как выйти из автоакции ВБ и не продавать ниже себестоимости</a></li>
+<li><a href="/stati/foto-dlya-marketplejsa/">Фото для маркетплейса: требования WB и Ozon и какие кадры нужны</a></li>
+<li><a href="/stati/marzhinalnost-tovara/">Маржинальность товара на маркетплейсе: формула и пример расчёта</a></li>
+<li><a href="/stati/oborachivaemost-tovara/">Оборачиваемость товара: формула в днях и данные WB и Ozon</a></li>
+</ul>
+<h2>Источники</h2>
+<p>Дата проверки — 12.12.2026.</p>
+<ul>
+<li>Как устанавливать цены и скидки — справочный центр WB, правка 08.10.2026 — <a href="https://seller.wildberries.ru/instructions/ru/ru/material/how-to-set-price-and-discount" target="_blank" rel="noopener">https://seller.wildberries.ru/instructions/ru/ru/material/how-to-set-price-and-discount</a></li>
+<li>Калькулятор прибыли — справочный центр WB, правка 04.09.2026 — <a href="https://seller.wildberries.ru/instructions/ru/ru/material/profit-calculator" target="_blank" rel="noopener">https://seller.wildberries.ru/instructions/ru/ru/material/profit-calculator</a></li>
+<li>Как установить минимальную цену и блокировку в автоакциях — справочный центр WB — <a href="https://seller.wildberries.ru/instructions/ru/ru/material/how-to-set-minimal-price-and-block-auto-promotions" target="_blank" rel="noopener">https://seller.wildberries.ru/instructions/ru/ru/material/how-to-set-minimal-price-and-block-auto-promotions</a></li>
+<li>Оферта WB, раздел 5 «Цена Товара, отчётность и расчёты» — <a href="https://seller.wildberries.ru/instructions/ru/ru/material/price-reporting-and-calculations" target="_blank" rel="noopener">https://seller.wildberries.ru/instructions/ru/ru/material/price-reporting-and-calculations</a></li>
+<li>Оферта WB, раздел 12 «Правила расчёта вознаграждения» — <a href="https://seller.wildberries.ru/instructions/ru/ru/material/calculating-remuneration-rules-and-fbs-acceptance-procedure" target="_blank" rel="noopener">https://seller.wildberries.ru/instructions/ru/ru/material/calculating-remuneration-rules-and-fbs-acceptance-procedure</a></li>
+<li>Вознаграждение Ozon за продажу товаров — база знаний Ozon Seller Edu — <a href="https://seller-edu.ozon.ru/libra/commissions-tariffs/commissions-tariffs-ozon/komissii-tovary-uslugi" target="_blank" rel="noopener">https://seller-edu.ozon.ru/libra/commissions-tariffs/commissions-tariffs-ozon/komissii-tovary-uslugi</a></li>
+<li>Обновим порядок наших расчётов — новости Ozon для продавцов — <a href="https://seller.ozon.ru/media/news/obnovim-poryadok-nashih-raschyotov/" target="_blank" rel="noopener">https://seller.ozon.ru/media/news/obnovim-poryadok-nashih-raschyotov/</a></li>
+<li>С 1 декабря считаем услуги по-новому — новости Ozon для продавцов — <a href="https://seller.ozon.ru/media/news/s-1-dekabrja-schitaem-uslugi-po-novomu/" target="_blank" rel="noopener">https://seller.ozon.ru/media/news/s-1-dekabrja-schitaem-uslugi-po-novomu/</a></li>
+<li>В «Заказах» покажем цену реализации — новости Ozon для продавцов — <a href="https://seller.ozon.ru/media/news/v-zakazakh-pokazhem-tsenu-realizatsii/" target="_blank" rel="noopener">https://seller.ozon.ru/media/news/v-zakazakh-pokazhem-tsenu-realizatsii/</a></li>
+<li>Обновили названия для цен и скидок в личном кабинете — новости Ozon для продавцов — <a href="https://seller.ozon.ru/media/news/obnovili-nazvaniya-dlya-cen-i-skidok-v-lichnom-kabinete/" target="_blank" rel="noopener">https://seller.ozon.ru/media/news/obnovili-nazvaniya-dlya-cen-i-skidok-v-lichnom-kabinete/</a></li>
+<li>Региональные коэффициенты цены — база знаний Ozon Seller Edu — <a href="https://seller-edu.ozon.ru/docs/prices/regional-price.html" target="_blank" rel="noopener">https://seller-edu.ozon.ru/docs/prices/regional-price.html</a></li>
+</ul></article></main>
+<footer class="ftr">
+  <div class="ftr-in">
+    <div class="ftr-links">
+      <a href="/stati/">Статьи</a>
+      <a href="/avtor/">Об авторе</a>
+      <a href="/kurs/">Курс «ИИ для селлеров»</a>
+      <a href="/">Сообщество «СИИстема»</a>
+      <a href="https://t.me/FirstonOzon" target="_blank" rel="noopener">Канал «Системный гуманИИст»</a>
+      <a href="https://t.me/sellersmafia" target="_blank" rel="noopener">Мафклуб предпринимателей</a>
+    </div>
+    <small>Роман Воробьёв · ИИ для селлеров маркетплейсов</small>
+  </div>
+</footer>
+</div>
+</body>
+</html>
