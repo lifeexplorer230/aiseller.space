@@ -1,0 +1,383 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>n8n агент для селлера: заказы, отзывы и остатки в Телеграм</title>
+<meta name="description" content="n8n агент для селлера WB и Ozon: что это, как собрать сводку заказов, отзывов и остатков в Телеграм, свой сервер или облако, цены и где n8n не нужен.">
+<link rel="canonical" href="https://www.aiseller.space/stati/n8n-agent/">
+<meta property="og:type" content="article">
+<meta property="og:url" content="https://www.aiseller.space/stati/n8n-agent/">
+<meta property="og:title" content="n8n агент для селлера: заказы, отзывы и остатки в Телеграм">
+<meta property="og:description" content="n8n агент для селлера WB и Ozon: что это, как собрать сводку заказов, отзывов и остатков в Телеграм, свой сервер или облако, цены и где n8n не нужен.">
+<meta property="og:locale" content="ru_RU">
+<meta property="og:site_name" content="ИИ для селлеров маркетплейсов">
+<meta property="og:image" content="https://www.aiseller.space/stati/n8n-agent/og.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="stylesheet" href="/fonts.css">
+<link rel="stylesheet" href="/style.css">
+<link rel="stylesheet" href="/stati/stati.css">
+<script type="application/ld+json">
+{
+ "@context": "https://schema.org",
+ "@graph": [
+  {
+   "@type": "Article",
+   "@id": "https://www.aiseller.space/stati/n8n-agent/#article",
+   "headline": "n8n агент для селлера: заказы, отзывы и остатки в Телеграм",
+   "description": "n8n агент для селлера WB и Ozon: что это, как собрать сводку заказов, отзывов и остатков в Телеграм, свой сервер или облако, цены и где n8n не нужен.",
+   "inLanguage": "ru",
+   "url": "https://www.aiseller.space/stati/n8n-agent/",
+   "mainEntityOfPage": "https://www.aiseller.space/stati/n8n-agent/",
+   "image": "https://www.aiseller.space/stati/n8n-agent/og.png",
+   "datePublished": "2026-12-18",
+   "dateModified": "2026-12-18",
+   "author": {
+    "@id": "https://www.aiseller.space/#roman"
+   },
+   "publisher": {
+    "@id": "https://www.aiseller.space/#roman"
+   },
+   "keywords": "n8n агент",
+   "citation": [
+    "https://n8n.io/pricing/",
+    "https://github.com/n8n-io/n8n/blob/master/LICENSE.md",
+    "https://docs.n8n.io/hosting/installation/docker/",
+    "https://blog.n8n.io/update-on-n8n-cloud-accounts-in-russia-and-belarus/",
+    "https://docs.n8n.io/integrations/builtin/cluster-nodes/root-nodes/n8n-nodes-langchain.agent/",
+    "https://docs.n8n.io/integrations/builtin/cluster-nodes/sub-nodes/n8n-nodes-langchain.lmchatanthropic/",
+    "https://docs.n8n.io/integrations/builtin/app-nodes/n8n-nodes-base.telegram/",
+    "https://docs.n8n.io/integrations/builtin/credentials/telegram/",
+    "https://seller.wildberries.ru/instructions/ru/ru/material/how-to-create-update-or-delete-a-wb-api-token",
+    "https://seller.wildberries.ru/instructions/ru/ru/material/wb-api-data-categories",
+    "https://seller.wildberries.ru/instructions/ru/ru/material/site-using-terms",
+    "https://seller-edu.ozon.ru/libra/api-ozon/how-to-api",
+    "https://seller.wildberries.ru/instructions/ru/ru/material/tariff-constructor-options",
+    "https://developers.openai.com/api/docs/supported-countries"
+   ]
+  },
+  {
+   "@type": "BreadcrumbList",
+   "itemListElement": [
+    {
+     "@type": "ListItem",
+     "position": 1,
+     "name": "Главная",
+     "item": "https://www.aiseller.space/"
+    },
+    {
+     "@type": "ListItem",
+     "position": 2,
+     "name": "Статьи",
+     "item": "https://www.aiseller.space/stati/"
+    },
+    {
+     "@type": "ListItem",
+     "position": 3,
+     "name": "n8n агент для селлера: заказы, отзывы и остатки в Телеграм",
+     "item": "https://www.aiseller.space/stati/n8n-agent/"
+    }
+   ]
+  },
+  {
+   "@type": "Person",
+   "@id": "https://www.aiseller.space/#roman",
+   "name": "Роман Воробьёв",
+   "url": "https://www.aiseller.space/avtor/",
+   "jobTitle": "Селлер Ozon и Wildberries, внедряет ИИ для селлеров",
+   "knowsAbout": [
+    "Wildberries",
+    "Ozon",
+    "Яндекс Маркет",
+    "нейросети для селлеров",
+    "Seller API",
+    "ИИ-агенты",
+    "Telegram-боты"
+   ],
+   "sameAs": [
+    "https://t.me/FirstonOzon",
+    "https://t.me/sellersmafia"
+   ]
+  },
+  {
+   "@type": "FAQPage",
+   "mainEntity": [
+    {
+     "@type": "Question",
+     "name": "n8n бесплатный?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Версию для своего сервера (Community Edition) можно использовать бесплатно для внутренних задач бизнеса. Платные — облако n8n Cloud (от €20 в месяц при оплате за год) и тариф Business для своего сервера. Отдельно платите за сервер и за нейросеть."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "Можно ли пользоваться n8n Cloud из России?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "С 7 марта 2022 года n8n не принимает новых клиентов облака из России и Беларуси и не принимает оттуда оплату. Версии для своего сервера это не касается."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "Можно ли собрать n8n агента без программиста?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Сценарий собирается мышкой, а код для разбора ответов API пишет нейросеть. Но сервер, обновления и резервные копии кто-то должен вести. Если готовы потратить на это пару вечеров — да. Если нет — берите готовый сервис или хостинг с уже установленным n8n."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "Какой токен WB давать n8n?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Если n8n стоит на вашем или арендованном сервере — персональный, с уровнем «Только чтение» и только нужными категориями. WB запрещает использовать персональный токен в облачных сервисах и передавать его третьим лицам."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "Чем n8n лучше бота из каталога или готового сервиса?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Гибкостью: любые площадки в одном сообщении, ваши правила, ваша нейросеть. Готовый сервис проще и быстрее подключить. Для одной задачи на одной площадке он обычно разумнее."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "Можно ли в n8n сделать автоответы на отзывы Ozon?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Через Seller API — только с подпиской «Управление отзывами» или Premium Pro. Без подписки методы отзывов не работают, и n8n тут не поможет."
+     }
+    }
+   ]
+  }
+ ]
+}
+</script>
+<!-- Yandex.Metrika counter -->
+<script type="text/javascript">
+(function(m,e,t,r,i,k,a){
+m[i]=m[i]||function(){(m[i].a=m[i].a||[]).push(arguments)};
+m[i].l=1*new Date();
+for (var j = 0; j < document.scripts.length; j++) {if (document.scripts[j].src === r) { return; }}
+k=e.createElement(t),a=e.getElementsByTagName(t)[0],k.async=1,k.src=r,a.parentNode.insertBefore(k,a)
+})(window, document,'script','https://mc.yandex.ru/metrika/tag.js?id=113669934', 'ym');
+
+ym(113669934, 'init', {ssr:true, webvisor:true, clickmap:true, ecommerce:"dataLayer", referrer: document.referrer, url: location.href, accurateTrackBounce:true, trackLinks:true});
+</script>
+<noscript><div><img src="https://mc.yandex.ru/watch/113669934" style="position:absolute; left:-9999px;" alt="" /></div></noscript>
+<!-- /Yandex.Metrika counter -->
+</head>
+<body>
+<div class="grid-bg"></div>
+<div class="layer">
+<header class="hdr">
+  <div class="hdr-in">
+    <a href="/" class="logo"><span class="dot"></span><span><span class="hl">ai</span>seller</span></a>
+    <nav class="nav">
+      <div class="only-wide"><div class="nav-links">
+        <a href="/stati/">Статьи</a><a href="/kurs/">Курс</a><a href="/">Сообщество</a>
+      </div></div>
+      <a href="/#napisat" class="btn btn-sm">Написать</a>
+    </nav>
+  </div>
+</header>
+<main class="st"><article class="st-in"><nav class="kroshki"><a href="/">Главная</a> / <a href="/stati/">Статьи</a></nav><p class="st-meta"><a href="/avtor/">Роман Воробьёв</a> · проверено 18.12.2026</p><h1>n8n агент для селлера: как собрать ИИ-сводку из кабинета в Телеграм</h1>
+<p>n8n — это конструктор автоматизаций: на экране вы соединяете блоки «по расписанию → забрать данные из API WB или Ozon → обработать → отправить в Телеграм». n8n агент — такой сценарий, в который добавлен блок с нейросетью: она читает данные и сама решает, что из них важно. Селлеру это даёт сводку новых заказов, черновики ответов на отзывы и предупреждение «товар кончится через неделю» без ручной выгрузки. Сам n8n бесплатно ставится на свой сервер, облачная версия платная, и новых клиентов из России она не принимает с марта 2022 года.</p>
+<h2>Коротко</h2>
+<ul>
+<li>n8n соединяет сервисы между собой. Код писать почти не нужно, но разбираться в API площадки и чуть-чуть в настройке сервера придётся.</li>
+<li>Узел AI Agent подключает к сценарию нейросеть (например, Claude) и инструменты, которые она может вызывать. Так обычная автоматизация превращается в агента.</li>
+<li>Свой сервер: n8n бесплатен для внутренних задач бизнеса. Облако n8n Cloud: от €20 в месяц при оплате за год, но новых клиентов из России n8n не принимает с марта 2022 года.</li>
+<li>Для WB важна деталь: персональный токен нельзя использовать в облачных сервисах. n8n на своём или арендованном сервере под это подходит.</li>
+<li>В чатах селлеров n8n почти не обсуждают. Зато регулярно спрашивают то, что он решает: как узнать заранее, что товар заканчивается, и почему не пришло уведомление о заказе.</li>
+</ul>
+<h2>Что такое n8n и чем «агент» отличается от обычной автоматизации</h2>
+<p>Сценарий в n8n называется workflow. Он состоит из узлов: каждый делает одно действие. Для селлера хватает четырёх видов:</p>
+<table>
+<thead>
+<tr>
+<th>Узел</th>
+<th>Что делает</th>
+<th>Пример для магазина</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Schedule Trigger</td>
+<td>запускает сценарий по расписанию</td>
+<td>каждое утро в 9:00 по МСК</td>
+</tr>
+<tr>
+<td>HTTP Request</td>
+<td>отправляет запрос в любой API</td>
+<td>забрать новые заказы FBS из WB или отправления из Ozon</td>
+</tr>
+<tr>
+<td>AI Agent + модель</td>
+<td>нейросеть читает данные и решает, что делать</td>
+<td>выбрать 5 товаров с самым быстрым падением остатка</td>
+</tr>
+<tr>
+<td>Telegram</td>
+<td>отправляет сообщение, файл, фото</td>
+<td>прислать сводку вам или в чат команды</td>
+</tr>
+</tbody>
+</table>
+<p>Обычная автоматизация делает одно и то же по жёсткому правилу: «если остаток меньше 10 — напиши». Агент получает задачу словами. По документации n8n, к узлу AI Agent подключают модель и хотя бы один инструмент, а агент сам решает, какой инструмент вызвать, чтобы выполнить задачу (<a href="https://docs.n8n.io/integrations/builtin/cluster-nodes/root-nodes/n8n-nodes-langchain.agent/" target="_blank" rel="noopener">n8n, AI Agent</a>). Модель Claude подключается отдельным узлом Anthropic Chat Model (<a href="https://docs.n8n.io/integrations/builtin/cluster-nodes/sub-nodes/n8n-nodes-langchain.lmchatanthropic/" target="_blank" rel="noopener">n8n</a>).</p>
+<p>Совет из практики: на старте селлеру почти всегда нужна обычная автоматизация, а не агент. Заказы, остатки, отзывы — это каждый день одни и те же данные и один формат отчёта. Нейросеть стоит добавлять туда, где нужно понимать текст: разложить отзывы по темам, написать черновик ответа, объяснить словами, что изменилось за неделю. Чем агент отличается от чат-бота и ChatGPT в окне браузера, я подробно разбирал в статье <a href="/stati/ii-agent-dlya-sellera/">ИИ-агент для селлера</a>.</p>
+<h2>Как собрать ИИ-агента в n8n: заказы, отзывы, остатки → Телеграм</h2>
+<p>Ниже порядок, по которому собирается первый сценарий. Он рассчитан на селлера без опыта программирования, но с готовностью потратить пару вечеров.</p>
+<ol>
+<li><strong>Создайте бота в Телеграме.</strong> Напишите @BotFather команду <code>/newbot</code>, задайте имя и юзернейм на <code>bot</code>. Токен, который выдаст BotFather, вставьте в n8n в поле Access Token (<a href="https://docs.n8n.io/integrations/builtin/credentials/telegram/" target="_blank" rel="noopener">n8n, Telegram credentials</a>). Чтобы бот писал в канал или группу, его нужно туда добавить.</li>
+<li><strong>Выпустите ключ площадки только на чтение.</strong> На WB: «Интеграции по API» → «Для интеграции вручную» → персональный токен с уровнем «Только чтение». Категории — по задаче: «Маркетплейс» для заказов FBS, «Вопросы и отзывы» для отзывов (<a href="https://seller.wildberries.ru/instructions/ru/ru/material/wb-api-data-categories" target="_blank" rel="noopener">категории WB API</a>). На Ozon: «Настройки → Seller API», роль только на чтение. Пошагово — в статьях <a href="/stati/api-klyuch-wildberries/">API Вайлдберриз</a> и <a href="/stati/api-ozon/">Озон API для селлера</a>.</li>
+<li><strong>Добавьте Schedule Trigger.</strong> Для сводки дня хватит одного запуска утром. Для новых заказов — раз в час. Чаще не нужно: у каждого метода API свой лимит запросов, и превышение заканчивается ошибкой 429.</li>
+<li><strong>Добавьте HTTP Request к API.</strong> Адрес метода и заголовки берите из документации площадки. У Ozon в каждом запросе передаются <code>Client-Id</code> и <code>Api-Key</code>. Ключ храните в разделе Credentials n8n, а не прямо в узле, — так он не попадёт в скриншот или в выгрузку сценария.</li>
+<li><strong>Добавьте AI Agent (по желанию).</strong> Задачу пишите так, как поставили бы её помощнику: «Из списка заказов за сутки посчитай итог по каждой площадке. Назови 3 артикула с самым большим падением к вчерашнему дню. Отдельно перечисли товары, где остатка меньше чем на 7 дней продаж». Пример готового сообщения работает лучше длинной инструкции.</li>
+<li><strong>Добавьте узел Telegram → Send Message.</strong> Выбираете бота и чат, в текст подставляете ответ агента.</li>
+<li><strong>Неделю сверяйте с кабинетом.</strong> Пока цифры в Телеграме несколько дней подряд не совпадают с кабинетом, верить им нельзя. Нейросеть может перепутать поле отчёта или посчитать не тот период.</li>
+</ol>
+<p>Что честно придётся сделать руками. Ответ API приходит в формате JSON — это текст со скобками и полями. Чтобы вытащить из него нужные поля, в n8n есть выражения и узел Code с JavaScript. Нейросеть пишет такие фрагменты хорошо, но проверять их всё равно вам. «Без программиста» здесь значит «без найма программиста», а не «без единой строчки кода».</p>
+<h3>Отзывы: где ИИ полезнее всего</h3>
+<p>Отзывы — лучшее место для нейросети в сценарии. Агент забирает новые отзывы, раскладывает их по темам (брак, размер, доставка) и готовит черновики ответов. Вы утверждаете их в Телеграме. Ограничение Ozon: методы отзывов в Seller API работают только с подпиской «Управление отзывами» или Premium Pro. Подробно о бане за автоответы и о встроенных функциях площадок — в статье <a href="/stati/otvety-na-otzyvy-nejroset/">Ответ на отзыв нейросетью</a>.</p>
+<h3>Остатки: какой сигнал полезен</h3>
+<p>В чатах селлеров на вопрос «как следите за заканчивающимися товарами» дали совет, который стоит заложить в задачу агенту сразу. Сигнал должен говорить не «хватит на 3 дня», а «закажите сегодня, иначе товара не будет 5 дней», то есть учитывать срок поставки. Темп продаж там советуют брать за 14 дней: за 7 дней пики искажают прогноз. Остатки FBO на Ozon обновлять не нужно, их ведёт сама площадка. Но читать их через API для прогноза можно.</p>
+<h2>Свой сервер или облако n8n: что выбрать селлеру из России</h2>
+<table>
+<thead>
+<tr>
+<th></th>
+<th>Свой сервер (Community Edition)</th>
+<th>n8n Cloud</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Цена самого n8n</td>
+<td>бесплатно для внутренних задач бизнеса</td>
+<td>Starter — €20/мес, 2 500 запусков сценариев; Pro — €50/мес, 10 000 запусков (при оплате за год, на декабрь 2026)</td>
+</tr>
+<tr>
+<td>Доступ из России</td>
+<td>ставится откуда угодно</td>
+<td>новых клиентов из России n8n не принимает с 7 марта 2022 года</td>
+</tr>
+<tr>
+<td>Кто обслуживает</td>
+<td>вы: обновления, резервные копии, защита</td>
+<td>n8n</td>
+</tr>
+<tr>
+<td>Токен WB</td>
+<td>персональный токен подходит: это ваша инфраструктура</td>
+<td>персональный токен для облачных сервисов WB запрещает</td>
+</tr>
+<tr>
+<td>Где лежат данные</td>
+<td>где ваш сервер</td>
+<td>на серверах n8n в ЕС</td>
+</tr>
+</tbody>
+</table>
+<p>Источники: <a href="https://n8n.io/pricing/" target="_blank" rel="noopener">тарифы n8n</a>, <a href="https://github.com/n8n-io/n8n/blob/master/LICENSE.md" target="_blank" rel="noopener">лицензия n8n</a>, <a href="https://blog.n8n.io/update-on-n8n-cloud-accounts-in-russia-and-belarus/" target="_blank" rel="noopener">блог n8n о Cloud в России и Беларуси</a>, <a href="https://seller.wildberries.ru/instructions/ru/ru/material/how-to-create-update-or-delete-a-wb-api-token" target="_blank" rel="noopener">инструкция WB по токенам</a>.</p>
+<p><strong>Лицензия.</strong> n8n распространяется по Sustainable Use License. Пользоваться и менять программу можно «только для внутренних задач бизнеса, некоммерческого или личного использования». Для своего магазина это подходит. Продавать доступ к своему n8n другим как услугу — уже нет.</p>
+<p><strong>Что значит «свой сервер».</strong> n8n ставится через Docker, и после запуска открывается в браузере на порту 5678 (<a href="https://docs.n8n.io/hosting/installation/docker/" target="_blank" rel="noopener">n8n, Docker</a>). n8n сам предупреждает: для самостоятельной установки нужно уметь настраивать серверы и контейнеры и защищать их. Ошибки приводят к потере данных, утечкам и простою. Если такого опыта нет, есть российские хостинги и облака с n8n, уже установленным «из коробки». Цены и условия у них разные, сравнивайте сами.</p>
+<p><strong>Сетевая ловушка, о которой мало пишут.</strong> Сценарию нужен доступ сразу к двум мирам: к API площадок и к Телеграму. Я собираю Telegram-ботов и подключаю ИИ к кабинету Ozon через API, и осенью 2026 года наткнулся на оба ограничения. С моего зарубежного сервера <code>api-seller.ozon.ru</code> не отвечает: соединение висит до таймаута. А из функции в российском Яндекс Облаке не отвечал <code>api.telegram.org</code>. Прежде чем платить за сервер на год, проверьте с него оба адреса. Если не отвечает один из них, сценарий будет падать молча.</p>
+<p><strong>Нейросеть для агента.</strong> Узел AI Agent работает с моделью через её API, и платить за неё нужно отдельно. Россия не входит в список стран, где OpenAI поддерживает свой API. Российские модели работают без VPN и оплачиваются в рублях. GigaChat или YandexGPT подключаются к n8n через тот же HTTP Request. Сравнение тарифов — в статье <a href="/stati/gigachat-dlya-biznesa/">ГигаЧат для бизнеса и YandexGPT</a>.</p>
+<h2>Где n8n не нужен</h2>
+<p>n8n — хороший инструмент, но часто его ставят ради задачи, которую уже закрывает что-то попроще.</p>
+<ul>
+<li><strong>Нужны только уведомления о заказах.</strong> Свои уведомления о заказах площадки уже присылают: в чатах селлеров их обсуждают регулярно. n8n нужен, когда вам важна сводка по WB и Ozon в одном сообщении или своё правило отбора.</li>
+<li><strong>Нужны только ответы на отзывы.</strong> У WB в конструкторе тарифов есть опции «ИИ-ответы на отзывы и вопросы» и «Автоответы на отзывы». У Ozon генерация ответов есть в подписках «Управление отзывами» и Premium Pro.</li>
+<li><strong>Нужна таблица, а не бот.</strong> Выгрузку заказов или остатков в Google Таблицу можно сделать коротким скриптом прямо в таблице, без сервера. Пример есть в статье <a href="/stati/api-ozon/">Озон API для селлера</a>.</li>
+<li><strong>Нужен готовый результат без настройки.</strong> Сервисы из каталога решений WB подключаются сервисным токеном: категории данных и настройки WB заполняет автоматически.</li>
+<li><strong>Хотите, чтобы ИИ сам менял цены и ставки.</strong> Технически n8n это позволяет, но давать агенту право записи без подтверждения человека я не советую. Ошибка в цене сразу бьёт по деньгам и по участию в акциях.</li>
+</ul>
+<p>Одно правило без исключений: подключайте n8n к кабинету только через официальный API. По оферте WB стороннее программное обеспечение можно подключать к порталу только через публичный API (<a href="https://seller.wildberries.ru/instructions/ru/ru/material/site-using-terms" target="_blank" rel="noopener">оферта WB, п. 9.9.6</a>). Схемы «нейросеть заходит в кабинет через браузер под вашим логином» сюда не подходят.</p>
+<h2>Что спрашивают про n8n и уведомления в чатах селлеров</h2>
+<p>Мы читаем около 200 Telegram-чатов селлеров WB и Ozon. С 22 сентября по 17 декабря 2026 года там задали 31 269 разных вопросов. Слово n8n не встретилось ни в одном. Во всех сообщениях чатов n8n упоминался 165 раз, но это одна и та же реклама перепродажи подписок на сервисы: два варианта текста в 7 чатах с 3 по 8 декабря. Make, Zapier и Albato за тот же период не упоминали ни разу.</p>
+<p>Это не значит, что задача никому не нужна. Селлеры описывают её своими словами: вручную мы нашли 6 разных вопросов про уведомления о заказах и остатках. Типичные сюжеты:</p>
+<ol>
+<li><strong>«Как вы следите за заканчивающимися товарами?»</strong> Ответ, который поддержали, — прогноз с учётом срока поставки и темп продаж за 14 дней (см. выше). Ещё один участник рассказал, что считает остатки через ГПТ: даёт нейросети доступ к кабинету через облачный браузер, и она шлёт уведомление в ТГ. Работает, но это доступ к кабинету в обход API.</li>
+<li><strong>«Какой бот показывает остатки FBO и FBS точно?»</strong> Ищут готовый бот, а не конструктор. Ответов на такие вопросы в нашей базе нет.</li>
+<li><strong>«Уведомления о заказах в ТГ не приходят третий день».</strong> В октябре в чате ответили, что сбой уведомлений о заказах в Телеграме признан и его устраняют. В декабре похожий вопрос: уведомления о заказах FBS приходят, а в сборочных заданиях заказов нет. Свой сценарий, который читает заказы прямо из API, не зависит от того, работают ли уведомления площадки.</li>
+</ol>
+<p>Ещё один вопрос из декабря полезно знать всем, кто строит сводки: «какая цена в уведомлении о заказе WB?». В чатах ответили: цена, по которой купил покупатель, до вычета комиссии. Сумму к выплате смотрят в финансовом отчёте. Если ваш агент считает выручку по заказам, назовите это в сообщении честно: «сумма заказов», а не «к выплате».</p>
+<p>Цифры и формулировки — из нашей базы вопросов. Это опыт селлеров, а не правила площадок.</p>
+<h2>Где ИИ в n8n помогает, а где нет</h2>
+<p><strong>Помогает:</strong></p>
+<ul>
+<li>писать выражения и код для разбора ответа API: вставляете пример JSON и пишете, какие поля нужны;</li>
+<li>объяснять ошибку из узла HTTP Request: 401 — ключ, 429 — лимит, таймаут — сеть;</li>
+<li>превращать сухие цифры в короткое сообщение: «что выросло, что упало, что решить сегодня»;</li>
+<li>разбирать отзывы по темам и готовить черновики ответов.</li>
+</ul>
+<p><strong>Не помогает:</strong></p>
+<ul>
+<li>не знает свежих версий методов. Модели учились на старой документации и уверенно предлагают отключённые методы. Сверяйте каждый адрес с документацией площадки;</li>
+<li>не обходит лимиты, подписки и сетевые блокировки;</li>
+<li>не отвечает за деньги. Цены, ставки, поставки и споры решает человек.</li>
+</ul>
+<p>Мой порядок для любого нового агента: сначала ключ только на чтение и неделя сверки с кабинетом, потом расширение. Права на запись — отдельным ключом и с подтверждением каждого действия в Телеграме.</p>
+<aside class="st-kurs"><p class="st-kurs-t">Курс «ИИ для селлеров»</p><p>Если хочется не читать про ИИ, а настроить его под свой магазин, — у меня есть курс для владельцев магазинов на Wildberries и Ozon. Без программирования, по шагам: подключаем ИИ к данным вашего кабинета и разбираем задачи вроде той, что в этой статье.</p><p><a class="btn" href="/kurs/">Подробнее о курсе</a></p></aside>
+<h2>Частые вопросы</h2>
+<p><strong>n8n бесплатный?</strong>
+Версию для своего сервера (Community Edition) можно использовать бесплатно для внутренних задач бизнеса. Платные — облако n8n Cloud (от €20 в месяц при оплате за год) и тариф Business для своего сервера. Отдельно платите за сервер и за нейросеть.</p>
+<p><strong>Можно ли пользоваться n8n Cloud из России?</strong>
+С 7 марта 2022 года n8n не принимает новых клиентов облака из России и Беларуси и не принимает оттуда оплату. Версии для своего сервера это не касается.</p>
+<p><strong>Можно ли собрать n8n агента без программиста?</strong>
+Сценарий собирается мышкой, а код для разбора ответов API пишет нейросеть. Но сервер, обновления и резервные копии кто-то должен вести. Если готовы потратить на это пару вечеров — да. Если нет — берите готовый сервис или хостинг с уже установленным n8n.</p>
+<p><strong>Какой токен WB давать n8n?</strong>
+Если n8n стоит на вашем или арендованном сервере — персональный, с уровнем «Только чтение» и только нужными категориями. WB запрещает использовать персональный токен в облачных сервисах и передавать его третьим лицам.</p>
+<p><strong>Чем n8n лучше бота из каталога или готового сервиса?</strong>
+Гибкостью: любые площадки в одном сообщении, ваши правила, ваша нейросеть. Готовый сервис проще и быстрее подключить. Для одной задачи на одной площадке он обычно разумнее.</p>
+<p><strong>Можно ли в n8n сделать автоответы на отзывы Ozon?</strong>
+Через Seller API — только с подпиской «Управление отзывами» или Premium Pro. Без подписки методы отзывов не работают, и n8n тут не поможет.</p>
+<h2>Об авторе</h2>
+<p>Я Роман Воробьёв, 8 лет продаю на Wildberries и Ozon, собираю ИИ-агентов на Claude, подключаю ИИ к кабинету Ozon через API и делаю Telegram-ботов. Такие задачи — сводки из кабинета в Телеграм и первые агенты на своём сервере — разбираем в клубе селлеров «СИИстема» (aiseller.space). С нуля — вводный курс «ИИ для селлеров» (aiseller.space/kurs).</p>
+<h2>Читайте также</h2>
+<ul>
+<li><a href="/stati/avtomatizaciya-marketplejsov/">Автоматизация маркетплейсов: что отдать сервисам и ИИ в 2026</a></li>
+<li><a href="/stati/api-ozon-wb/">API Озон и WB для селлера: что автоматизировать без программиста</a></li>
+<li><a href="/stati/api-ozon/">Озон API для селлера: ключ, роли и выгрузка без программиста</a></li>
+<li><a href="/stati/bot-dlya-wildberries/">Бот для Вайлдберриз: какие полезны, а какие опасны селлеру</a></li>
+</ul>
+<h2>Источники</h2>
+<p>Дата проверки — 18.12.2026.</p>
+<ul>
+<li>n8n. Тарифы (Starter, Pro, Business) — <a href="https://n8n.io/pricing/" target="_blank" rel="noopener">https://n8n.io/pricing/</a></li>
+<li>n8n. Sustainable Use License — <a href="https://github.com/n8n-io/n8n/blob/master/LICENSE.md" target="_blank" rel="noopener">https://github.com/n8n-io/n8n/blob/master/LICENSE.md</a></li>
+<li>n8n. Установка через Docker — <a href="https://docs.n8n.io/hosting/installation/docker/" target="_blank" rel="noopener">https://docs.n8n.io/hosting/installation/docker/</a></li>
+<li>n8n. Update on n8n Cloud accounts in Russia and Belarus (10.03.2022) — <a href="https://blog.n8n.io/update-on-n8n-cloud-accounts-in-russia-and-belarus/" target="_blank" rel="noopener">https://blog.n8n.io/update-on-n8n-cloud-accounts-in-russia-and-belarus/</a></li>
+<li>n8n. Узел AI Agent — <a href="https://docs.n8n.io/integrations/builtin/cluster-nodes/root-nodes/n8n-nodes-langchain.agent/" target="_blank" rel="noopener">https://docs.n8n.io/integrations/builtin/cluster-nodes/root-nodes/n8n-nodes-langchain.agent/</a></li>
+<li>n8n. Узел Anthropic Chat Model — <a href="https://docs.n8n.io/integrations/builtin/cluster-nodes/sub-nodes/n8n-nodes-langchain.lmchatanthropic/" target="_blank" rel="noopener">https://docs.n8n.io/integrations/builtin/cluster-nodes/sub-nodes/n8n-nodes-langchain.lmchatanthropic/</a></li>
+<li>n8n. Узел Telegram — <a href="https://docs.n8n.io/integrations/builtin/app-nodes/n8n-nodes-base.telegram/" target="_blank" rel="noopener">https://docs.n8n.io/integrations/builtin/app-nodes/n8n-nodes-base.telegram/</a></li>
+<li>n8n. Подключение Telegram (BotFather, Access Token) — <a href="https://docs.n8n.io/integrations/builtin/credentials/telegram/" target="_blank" rel="noopener">https://docs.n8n.io/integrations/builtin/credentials/telegram/</a></li>
+<li>n8n Community. Где хранятся данные n8n Cloud — <a href="https://community.n8n.io/t/n8n-server-location-for-hosted-offer/74256" target="_blank" rel="noopener">https://community.n8n.io/t/n8n-server-location-for-hosted-offer/74256</a></li>
+<li>WB. Как создать, обновить или удалить токен WB API (правка 18.05.2026) — <a href="https://seller.wildberries.ru/instructions/ru/ru/material/how-to-create-update-or-delete-a-wb-api-token" target="_blank" rel="noopener">https://seller.wildberries.ru/instructions/ru/ru/material/how-to-create-update-or-delete-a-wb-api-token</a></li>
+<li>WB. Категории данных WB API — <a href="https://seller.wildberries.ru/instructions/ru/ru/material/wb-api-data-categories" target="_blank" rel="noopener">https://seller.wildberries.ru/instructions/ru/ru/material/wb-api-data-categories</a></li>
+<li>WB. Оферта, раздел 9, п. 9.9.6 — <a href="https://seller.wildberries.ru/instructions/ru/ru/material/site-using-terms" target="_blank" rel="noopener">https://seller.wildberries.ru/instructions/ru/ru/material/site-using-terms</a></li>
+<li>WB. Опции конструктора тарифов — <a href="https://seller.wildberries.ru/instructions/ru/ru/material/tariff-constructor-options" target="_blank" rel="noopener">https://seller.wildberries.ru/instructions/ru/ru/material/tariff-constructor-options</a></li>
+<li>Ozon. Начало работы с Seller API — <a href="https://seller-edu.ozon.ru/libra/api-ozon/how-to-api" target="_blank" rel="noopener">https://seller-edu.ozon.ru/libra/api-ozon/how-to-api</a></li>
+<li>OpenAI. Supported countries and territories — <a href="https://developers.openai.com/api/docs/supported-countries" target="_blank" rel="noopener">https://developers.openai.com/api/docs/supported-countries</a></li>
+</ul></article></main>
+<footer class="ftr">
+  <div class="ftr-in">
+    <div class="ftr-links">
+      <a href="/stati/">Статьи</a>
+      <a href="/avtor/">Об авторе</a>
+      <a href="/kurs/">Курс «ИИ для селлеров»</a>
+      <a href="/">Сообщество «СИИстема»</a>
+      <a href="https://t.me/FirstonOzon" target="_blank" rel="noopener">Канал «Системный гуманИИст»</a>
+      <a href="https://t.me/sellersmafia" target="_blank" rel="noopener">Мафклуб предпринимателей</a>
+    </div>
+    <small>Роман Воробьёв · ИИ для селлеров маркетплейсов</small>
+  </div>
+</footer>
+</div>
+</body>
+</html>
