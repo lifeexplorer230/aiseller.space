@@ -159,9 +159,10 @@ def stranica(meta, body, istochniki):
     tel = re.sub(r'<a href="/stati/([a-z0-9-]+)/?">(.*?)</a>',
                  lambda m: m.group(0) if m.group(1) in OPUBL else m.group(2), tel)
     data = meta.get('data_proverki', SEGODNYA)
+    obn = meta.get('data_obnovleniya')  # правка части вышедшей статьи без полной перепроверки
     graf = [
         {"@type": "Article", "@id": url + "#article", "headline": title, "description": descr,
-         "inLanguage": "ru", "url": url, "mainEntityOfPage": url, "image": url + 'og.png', "datePublished": meta.get('data_publikacii', data), "dateModified": data,
+         "inLanguage": "ru", "url": url, "mainEntityOfPage": url, "image": url + 'og.png', "datePublished": meta.get('data_publikacii', data), "dateModified": obn or data,
          "author": {"@id": f"{SITE}/#roman"}, "publisher": {"@id": f"{SITE}/#roman"},
          "keywords": meta.get('glavnyj_zapros', ''), **({"citation": istochniki[:20]} if istochniki else {})},
         {"@type": "BreadcrumbList", "itemListElement": [
@@ -176,7 +177,8 @@ def stranica(meta, body, istochniki):
     jsonld = json.dumps({"@context": "https://schema.org", "@graph": graf}, ensure_ascii=False, indent=1)
     shapka = HEAD.format(title=html.escape(title), descr=html.escape(descr), url=url, ogtype='article', jsonld=jsonld, ogimg=url + 'og.png')
     krohi = f'<nav class="kroshki"><a href="/">Главная</a> / <a href="/stati/">Статьи</a></nav>'
-    podpis = (f'<p class="st-meta"><a href="/avtor/">Роман Воробьёв</a> · проверено {dt.date.fromisoformat(data):%d.%m.%Y}</p>')
+    podpis = (f'<p class="st-meta"><a href="/avtor/">Роман Воробьёв</a> · проверено {dt.date.fromisoformat(data):%d.%m.%Y}'
+              + (f' · обновлено {dt.date.fromisoformat(obn):%d.%m.%Y}' if obn else '') + '</p>')
     return shapka + f'<main class="st"><article class="st-in">{krohi}{podpis}{tel}</article></main>\n' + FOOT
 
 def spisok(statyi):
