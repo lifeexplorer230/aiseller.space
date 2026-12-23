@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Bekap zerg3 — резервные копии в Google Диск</title>
+    <meta name="robots" content="noindex">
+    <style>
+        *{box-sizing:border-box}
+        body{margin:0;background:#0A0B0C;color:#C9CDD1;
+             font-family:system-ui,-apple-system,"Segoe UI",Roboto,Arial,sans-serif;
+             -webkit-font-smoothing:antialiased}
+        .doc{max-width:680px;margin:0 auto;padding:56px 24px 90px}
+        .doc h1{font-size:clamp(26px,4vw,34px);line-height:1.15;margin:0 0 10px;color:#F4F5F6;letter-spacing:-.02em}
+        .doc .lead{color:#9DA1A6;margin:0 0 38px;font-size:17px;line-height:1.6}
+        .doc h2{font-size:19px;line-height:1.3;margin:36px 0 10px;color:#F4F5F6}
+        .doc p,.doc li{font-size:16px;line-height:1.7;margin:0 0 10px}
+        .doc ul{padding-left:22px;margin:0 0 10px}
+        .doc a{color:#C9F14A}
+        .doc a:hover{color:#E6FF8F}
+        .doc .back{display:inline-block;margin-top:40px;font-size:15px;text-decoration:none}
+    </style>
+</head>
+<body>
+<main class="doc">
+    <h1>Bekap zerg3</h1>
+    <p class="lead">Программа для личного пользования: раз в день сохраняет зашифрованную резервную копию сервера в Google Диск его владельца. Посторонние пользователи к ней не подключаются.</p>
+
+    <h2>Что делает программа</h2>
+    <ul>
+        <li>Создаёт в Google Диске владельца папку с резервными копиями и записывает туда новые.</li>
+        <li>Удаляет из этой папки свои устаревшие копии.</li>
+        <li>Читает эти же копии, когда нужно восстановить данные.</li>
+    </ul>
+
+    <h2 id="privacy">Политика конфиденциальности</h2>
+    <ul>
+        <li><b>Доступ.</b> Программа запрашивает у Google одно разрешение, drive.file: она видит только те файлы, которые создала сама. Остальные файлы на Диске, почта и контакты ей недоступны.</li>
+        <li><b>Хранение.</b> Копии шифруются на сервере до отправки. Ключ доступа к Google хранится на том же сервере, в закрытой папке.</li>
+        <li><b>Передача.</b> Данные, полученные от Google, никому не передаются и не продаются, не используются для рекламы и обучения моделей ИИ.</li>
+        <li><b>Удаление.</b> Доступ можно отозвать в любой момент в <a href="https://myaccount.google.com/connections" rel="noopener">настройках аккаунта Google</a>. Сами копии удаляются из Google Диска обычным способом.</li>
+    </ul>
+
+    <h2>In English</h2>
+    <p>Bekap zerg3 is a personal, single-user tool. It stores encrypted server backups in its owner's Google Drive.</p>
+    <p><b>Privacy policy.</b> The app requests only the drive.file permission, so it can access only the files it created itself. Backups are encrypted before upload. Google user data is not shared, sold, used for advertising or used to train AI models. Access can be revoked at any time in the <a href="https://myaccount.google.com/connections" rel="noopener">Google Account settings</a>.</p>
+
+    <p>Обновлено 24 декабря 2026 года.</p>
+    <a class="back" href="/">← На главную</a>
+</main>
+</body>
+</html>
