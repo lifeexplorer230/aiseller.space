@@ -1,0 +1,473 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Рентабельность товара на маркетплейсе: формула, ROI и норма</title>
+<meta name="description" content="Рентабельность товара: чем отличается от маржи и наценки, формулы рентабельности продаж и ROI, расчёт на WB и Ozon после удержаний и какая считается нормой.">
+<link rel="canonical" href="https://www.aiseller.space/stati/rentabelnost-tovara/">
+<meta property="og:type" content="article">
+<meta property="og:url" content="https://www.aiseller.space/stati/rentabelnost-tovara/">
+<meta property="og:title" content="Рентабельность товара на маркетплейсе: формула, ROI и норма">
+<meta property="og:description" content="Рентабельность товара: чем отличается от маржи и наценки, формулы рентабельности продаж и ROI, расчёт на WB и Ozon после удержаний и какая считается нормой.">
+<meta property="og:locale" content="ru_RU">
+<meta property="og:site_name" content="ИИ для селлеров маркетплейсов">
+<meta property="og:image" content="https://www.aiseller.space/stati/rentabelnost-tovara/og.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="stylesheet" href="/fonts.css">
+<link rel="stylesheet" href="/style.css">
+<link rel="stylesheet" href="/stati/stati.css">
+<script type="application/ld+json">
+{
+ "@context": "https://schema.org",
+ "@graph": [
+  {
+   "@type": "Article",
+   "@id": "https://www.aiseller.space/stati/rentabelnost-tovara/#article",
+   "headline": "Рентабельность товара на маркетплейсе: формула, ROI и норма",
+   "description": "Рентабельность товара: чем отличается от маржи и наценки, формулы рентабельности продаж и ROI, расчёт на WB и Ozon после удержаний и какая считается нормой.",
+   "inLanguage": "ru",
+   "url": "https://www.aiseller.space/stati/rentabelnost-tovara/",
+   "mainEntityOfPage": "https://www.aiseller.space/stati/rentabelnost-tovara/",
+   "image": "https://www.aiseller.space/stati/rentabelnost-tovara/og.png",
+   "datePublished": "2026-12-24",
+   "dateModified": "2026-12-24",
+   "author": {
+    "@id": "https://www.aiseller.space/#roman"
+   },
+   "publisher": {
+    "@id": "https://www.aiseller.space/#roman"
+   },
+   "keywords": "рентабельность товара",
+   "citation": [
+    "https://seller.wildberries.ru/instructions/ru/ru/material/unit-economy-report",
+    "https://seller.wildberries.ru/instructions/ru/ru/material/logistics-types-and-cost-calculation",
+    "https://seller.wildberries.ru/instructions/ru/ru/material/storage-of-goods-in-a-warehouse",
+    "https://www.garant.ru/products/ipo/prime/doc/414073177/",
+    "https://legalacts.ru/doc/prikaz-fns-rf-ot-30052007-n-mm-3-06333/",
+    "https://www.cbr.ru/press/keypr/",
+    "https://seller-edu.ozon.ru/libra/fbs/scheme-of-work/stoimost-dostavki-fbs",
+    "https://selsup.ru/blog/ozon-plata-za-prodazhu-dekabr-2026/",
+    "https://restata.ru/blog/ozon-otmenyaet-bally-za-skidki-s-1-dekabrya-chto-izmenitsya-dlya-prodavca"
+   ]
+  },
+  {
+   "@type": "BreadcrumbList",
+   "itemListElement": [
+    {
+     "@type": "ListItem",
+     "position": 1,
+     "name": "Главная",
+     "item": "https://www.aiseller.space/"
+    },
+    {
+     "@type": "ListItem",
+     "position": 2,
+     "name": "Статьи",
+     "item": "https://www.aiseller.space/stati/"
+    },
+    {
+     "@type": "ListItem",
+     "position": 3,
+     "name": "Рентабельность товара на маркетплейсе: формула, ROI и норма",
+     "item": "https://www.aiseller.space/stati/rentabelnost-tovara/"
+    }
+   ]
+  },
+  {
+   "@type": "Person",
+   "@id": "https://www.aiseller.space/#roman",
+   "name": "Роман Воробьёв",
+   "url": "https://www.aiseller.space/avtor/",
+   "jobTitle": "Селлер Ozon и Wildberries, внедряет ИИ для селлеров",
+   "knowsAbout": [
+    "Wildberries",
+    "Ozon",
+    "Яндекс Маркет",
+    "нейросети для селлеров",
+    "Seller API",
+    "ИИ-агенты",
+    "Telegram-боты"
+   ],
+   "sameAs": [
+    "https://t.me/FirstonOzon",
+    "https://t.me/sellersmafia"
+   ]
+  },
+  {
+   "@type": "FAQPage",
+   "mainEntity": [
+    {
+     "@type": "Question",
+     "name": "Чем рентабельность отличается от маржи?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Маржа — деньги или процент, которые остаются с продажи одной штуки. Рентабельность сравнивает прибыль с выбранной базой: выручкой, закупкой или всеми затратами. Если делить на цену и вычесть одни и те же расходы, маржинальность и рентабельность продаж совпадут."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "Рентабельность товара может быть больше 100%?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "ROI — да: купили за 100 ₽, заработали 150 ₽ чистыми, получилось 150%. Рентабельность продаж — нет, прибыль не бывает больше цены."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "Какую минимальную маржу или ROI закладывать под Ozon?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Общего минимума нет. Посчитайте ROI за один оборот и сравните с ценой денег за тот же срок. Потом проверьте, останется ли плюс при цене ниже на 10% и рекламе дороже в полтора раза."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "Как посчитать рентабельность, если Ozon показывает странную маржу?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Возьмите закрытые заказы в «Финансы → Экономика магазина». Из денег, начисленных после всех услуг, вычтите рекламу, если она ещё не учтена, налог и себестоимость. Прибыль разделите на цену или на себестоимость."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "Нужно ли считать каждый товар, если магазин в плюсе?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Да. Прибыльные артикулы легко прячут убыточные. Считайте средние цифры по артикулу за закрытый месяц, а не каждую отдельную продажу."
+     }
+    }
+   ]
+  }
+ ]
+}
+</script>
+<!-- Yandex.Metrika counter -->
+<script type="text/javascript">
+(function(m,e,t,r,i,k,a){
+m[i]=m[i]||function(){(m[i].a=m[i].a||[]).push(arguments)};
+m[i].l=1*new Date();
+for (var j = 0; j < document.scripts.length; j++) {if (document.scripts[j].src === r) { return; }}
+k=e.createElement(t),a=e.getElementsByTagName(t)[0],k.async=1,k.src=r,a.parentNode.insertBefore(k,a)
+})(window, document,'script','https://mc.yandex.ru/metrika/tag.js?id=113669934', 'ym');
+
+ym(113669934, 'init', {ssr:true, webvisor:true, clickmap:true, ecommerce:"dataLayer", referrer: document.referrer, url: location.href, accurateTrackBounce:true, trackLinks:true});
+</script>
+<noscript><div><img src="https://mc.yandex.ru/watch/113669934" style="position:absolute; left:-9999px;" alt="" /></div></noscript>
+<!-- /Yandex.Metrika counter -->
+</head>
+<body>
+<div class="grid-bg"></div>
+<div class="layer">
+<header class="hdr">
+  <div class="hdr-in">
+    <a href="/" class="logo"><span class="dot"></span><span><span class="hl">ai</span>seller</span></a>
+    <nav class="nav">
+      <div class="only-wide"><div class="nav-links">
+        <a href="/stati/">Статьи</a><a href="/kurs/">Курс</a><a href="/">Сообщество</a>
+      </div></div>
+      <a href="/#napisat" class="btn btn-sm">Написать</a>
+    </nav>
+  </div>
+</header>
+<main class="st"><article class="st-in"><nav class="kroshki"><a href="/">Главная</a> / <a href="/stati/">Статьи</a></nav><p class="st-meta"><a href="/avtor/">Роман Воробьёв</a> · проверено 24.12.2026</p><h1>Рентабельность товара на маркетплейсе: как посчитать и какая считается нормальной</h1>
+<p>Рентабельность товара показывает, сколько процентов прибыли он приносит. Считать её можно двумя способами. Рентабельность продаж = прибыль / цена × 100%: сколько остаётся с каждого рубля выручки. Рентабельность вложений (ROI) = прибыль / себестоимость × 100%: сколько приносит каждый рубль, потраченный на закупку. В примере ниже товар за 1 500 ₽ даёт на WB 286 ₽ прибыли. Это 19% рентабельности продаж и 72% ROI. Обе цифры верные, просто отвечают на разные вопросы.</p>
+<h2>Коротко</h2>
+<ul>
+<li>Наценка сравнивает цену с закупкой и не видит расходов площадки. Рентабельность считают после комиссии, логистики, рекламы и налога.</li>
+<li>Рентабельность продаж помогает понять, какую скидку выдержит цена. ROI помогает решить, в какой товар вложить деньги.</li>
+<li>ROI без срока ничего не значит: 35% за месяц выгоднее, чем 72% за четыре месяца.</li>
+<li>Единой нормы нет. По данным ФНС, у розничной торговли за 2025 год рентабельность проданных товаров составила 5,8%, но считается она от затрат.</li>
+<li>В отчёте WB у ROI своя формула, а на Ozon после 1 декабря селлеры жалуются на скачки маржи в кабинете. Перед решением пересчитайте сами.</li>
+</ul>
+<h2>Рентабельность, маржа и наценка: в чём разница</h2>
+<p>Все показатели отличаются тем, что стоит сверху и снизу дроби. Возьмём товар с ценой 1 500 ₽, себестоимостью 400 ₽ и прибылью 286 ₽.</p>
+<table>
+<thead>
+<tr>
+<th>Показатель</th>
+<th>Формула</th>
+<th>Результат</th>
+<th>На какой вопрос отвечает</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Наценка</td>
+<td>(цена − себестоимость) / себестоимость</td>
+<td>275%</td>
+<td>На сколько процентов цена выше закупки</td>
+</tr>
+<tr>
+<td>Маржа в рублях</td>
+<td>цена − расходы на штуку</td>
+<td>286 ₽</td>
+<td>Сколько денег остаётся с продажи</td>
+</tr>
+<tr>
+<td>Рентабельность продаж</td>
+<td>прибыль / цена</td>
+<td>19%</td>
+<td>Сколько копеек остаётся с рубля выручки</td>
+</tr>
+<tr>
+<td>ROI, рентабельность вложений</td>
+<td>прибыль / себестоимость</td>
+<td>72%</td>
+<td>Сколько приносит рубль закупки</td>
+</tr>
+<tr>
+<td>Рентабельность затрат</td>
+<td>прибыль / все расходы на штуку</td>
+<td>24%</td>
+<td>Сколько приносит рубль любых расходов</td>
+</tr>
+</tbody>
+</table>
+<p>Маржинальность и рентабельность продаж считаются почти одинаково, поэтому их и путают. Разница в том, что успели вычесть. Маржинальность обычно берут по одной штуке, до бухгалтера, сервисов и зарплат. Чистая рентабельность учитывает и эти расходы. Как посчитать первую и что в ней забывают, разобрано в статье <a href="/stati/marzhinalnost-tovara/">Маржинальность товара на маркетплейсе</a>.</p>
+<p>Когда вам называют процент, задайте два вопроса: от чего он посчитан и какие расходы уже вычтены. Без этого 19% и 72% выглядят как два разных товара.</p>
+<h2>Рентабельность продаж или ROI: на что смотреть</h2>
+<p><strong>Рентабельность продажи товара</strong> показывает запас прочности цены. Но 19% не означают, что ноль наступит ровно при скидке 19%: вместе с ценой падают комиссия, реклама и налог. В примере ниже товар на WB выходит в ноль при цене около 970 ₽, то есть при скидке примерно 35%. А уже при скидке 25% от 286 ₽ прибыли остаётся 84 ₽.</p>
+<p><strong>ROI</strong> нужен для закупки. Допустим, есть 100 000 ₽ и два товара. Здесь важен срок, за который деньги возвращаются:</p>
+<table>
+<thead>
+<tr>
+<th></th>
+<th>Товар А</th>
+<th>Товар Б</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>ROI за один оборот</td>
+<td>72%</td>
+<td>35%</td>
+</tr>
+<tr>
+<td>Партия продаётся за</td>
+<td>120 дней</td>
+<td>30 дней</td>
+</tr>
+<tr>
+<td>Оборотов за 360 дней</td>
+<td>3</td>
+<td>12</td>
+</tr>
+<tr>
+<td>Прибыль на 100 000 ₽ за год</td>
+<td>216 000 ₽</td>
+<td>420 000 ₽</td>
+</tr>
+</tbody>
+</table>
+<p>Расчёт упрощённый: прибыль забираем, обратно вкладываем только закупку, спроса хватает на все партии. На практике в срок оборота войдут ещё дорога от поставщика и ожидание выплаты. Но вывод от этого не меняется: ROI сравнивают только вместе со сроком. Как посчитать срок, описано в статье <a href="/stati/oborachivaemost-tovara/">Оборачиваемость товара</a>.</p>
+<h2>Как посчитать рентабельность товара: пример на WB и Ozon</h2>
+<p>Товар один и тот же: цена 1 500 ₽, себестоимость с доставкой до склада и упаковкой 400 ₽, объём 1,8 литра, выкуп 90%. Продаём со склада площадки.</p>
+<p>Логистика и хранение WB взяты из справки. Доставка: (46 + 0,8 × 14) × 170% = 97,24 ₽, обратная — 57,2 ₽ без коэффициента (<a href="https://seller.wildberries.ru/instructions/ru/ru/material/logistics-types-and-cost-calculation" target="_blank" rel="noopener">справка WB</a>). Хранение — 0,08 ₽ за литр в день с коэффициентом 170% (<a href="https://seller.wildberries.ru/instructions/ru/ru/material/storage-of-goods-in-a-warehouse" target="_blank" rel="noopener">справка WB</a>), товар лежит 40 дней. Это тарифы на середину октября 2026 года, сверьте их в кабинете.</p>
+<p>Остальное — <strong>условные цифры</strong>: комиссии, приём оплаты, реклама 10% от выручки, налог 6% и 100 ₽ за поездку по Ozon. НДС и страховые взносы не учтены. Доставка до места выдачи на Ozon — 25 ₽ за отправление, как <a href="https://seller-edu.ozon.ru/libra/fbs/scheme-of-work/stoimost-dostavki-fbs" target="_blank" rel="noopener">в тарифах FBS</a>. Для FBO её нужно уточнить в базе знаний Ozon.</p>
+<table>
+<thead>
+<tr>
+<th>На одну проданную штуку</th>
+<th>WB</th>
+<th>Ozon</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><strong>Цена</strong></td>
+<td><strong>1 500 ₽</strong></td>
+<td><strong>1 500 ₽</strong></td>
+</tr>
+<tr>
+<td>Комиссия (WB 27%, Ozon 40%)</td>
+<td>−405 ₽</td>
+<td>−600 ₽</td>
+</tr>
+<tr>
+<td>Приём оплаты (WB 3%, Ozon 2%)</td>
+<td>−45 ₽</td>
+<td>−30 ₽</td>
+</tr>
+<tr>
+<td>Логистика с невыкупами</td>
+<td>−114 ₽</td>
+<td>−122 ₽</td>
+</tr>
+<tr>
+<td>Доставка до места выдачи</td>
+<td>—</td>
+<td>−28 ₽</td>
+</tr>
+<tr>
+<td>Хранение</td>
+<td>−10 ₽</td>
+<td>0 ₽</td>
+</tr>
+<tr>
+<td>Реклама</td>
+<td>−150 ₽</td>
+<td>−150 ₽</td>
+</tr>
+<tr>
+<td>Налог</td>
+<td>−90 ₽</td>
+<td>−90 ₽</td>
+</tr>
+<tr>
+<td>Себестоимость</td>
+<td>−400 ₽</td>
+<td>−400 ₽</td>
+</tr>
+<tr>
+<td><strong>Прибыль</strong></td>
+<td><strong>286 ₽</strong></td>
+<td><strong>80 ₽</strong></td>
+</tr>
+<tr>
+<td><strong>Рентабельность продаж</strong></td>
+<td><strong>19%</strong></td>
+<td><strong>5%</strong></td>
+</tr>
+<tr>
+<td><strong>ROI</strong></td>
+<td><strong>72%</strong></td>
+<td><strong>20%</strong></td>
+</tr>
+</tbody>
+</table>
+<p>Логистика на WB: на 100 заказов приходится 100 доставок, 10 возвратов и 90 продаж. Получается (100 × 97,24 + 10 × 57,2) / 90 ≈ 114 ₽.</p>
+<p>Наценка на обеих площадках 275%, а ROI отличается больше чем втрое. Это не значит, что Ozon хуже: при другой категории и ставке может выйти наоборот. Сколько площадка берёт у вас, смотрите в <a href="/stati/yunit-ekonomika-wildberries/">юнит-экономике Вайлдберриз</a> и <a href="/stati/yunit-ekonomika-ozon/">юнит-экономике Ozon</a>.</p>
+<h3>Рентабельность товара и рентабельность магазина</h3>
+<p>В таблице нет расходов, которые вы платите даже при нуле продаж. Пусть бухгалтер, сервисы и помощник стоят 45 000 ₽ в месяц, а на WB продаётся 300 штук. Это ещё 150 ₽ на каждую. Прибыль падает с 286 до 136 ₽, рентабельность продаж — с 19 до 9%.</p>
+<p>Поэтому товар может быть рентабельным, а магазин — нет. Сколько штук нужно, чтобы перекрыть постоянные расходы, показывает <a href="/stati/tochka-bezubytochnosti/">точка безубыточности</a>.</p>
+<h2>Какая рентабельность проданных товаров считается нормальной</h2>
+<p>Норматива для маркетплейсов нет. Есть четыре ориентира, и у каждого своя линейка.</p>
+<ol>
+<li><strong>Статистика ФНС.</strong> За 2025 год рентабельность проданных товаров, продукции, работ и услуг по всей экономике — 10,9%, в розничной торговле без автомобилей — 5,8% (<a href="https://www.garant.ru/products/ipo/prime/doc/414073177/" target="_blank" rel="noopener">данные ФНС от 05.05.2026</a>). Здесь прибыль от продаж делят на себестоимость вместе с коммерческими и управленческими расходами (<a href="https://legalacts.ru/doc/prikaz-fns-rf-ot-30052007-n-mm-3-06333/" target="_blank" rel="noopener">приказ ФНС, приложение 4</a>). В нашем примере на WB ближе всего к этому 136 / 1 364 ≈ 10%. Сравнивать 5,8% со своим ROI в 72% нельзя: это разные дроби.</li>
+<li><strong>Шкала WB.</strong> В отчёте «Юнит-экономика» маржинальность ниже 0% считается низкой, от 0 до 20% — средней, от 20% — высокой (<a href="https://seller.wildberries.ru/instructions/ru/ru/material/unit-economy-report" target="_blank" rel="noopener">справка WB</a>). Это деление внутри отчёта, а не норма рынка. От какой суммы берётся процент, справка не уточняет, поэтому со своими 19% сравнивайте осторожно.</li>
+<li><strong>Стоимость денег.</strong> Ключевая ставка — <a href="https://www.cbr.ru/press/keypr/" target="_blank" rel="noopener">14% годовых</a>, решение от 18 декабря 2026 года. Для своих денег минимальный ROI за оборот = годовая ставка × дни оборота / 365. При 120 днях и 14% это 4,6%. Если закупаете в кредит под 30%, уже 9,9%. Ниже этого порога товар не оправдывает даже цену денег, не говоря о риске и вашем времени.</li>
+<li><strong>Запас на плохой месяц.</strong> Проверьте, что останется, если условия ухудшатся.</li>
+</ol>
+<p>Вот тот же товар на WB, меняем по одному условию:</p>
+<table>
+<thead>
+<tr>
+<th>Что изменилось</th>
+<th>Прибыль</th>
+<th>Рентабельность продаж</th>
+<th>ROI</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Исходный вариант</td>
+<td>286 ₽</td>
+<td>19%</td>
+<td>72%</td>
+</tr>
+<tr>
+<td>Закупка дешевле на 10%</td>
+<td>326 ₽</td>
+<td>22%</td>
+<td>91%</td>
+</tr>
+<tr>
+<td>Выкуп упал с 90 до 70%</td>
+<td>237 ₽</td>
+<td>16%</td>
+<td>59%</td>
+</tr>
+<tr>
+<td>Реклама выросла с 10 до 15%</td>
+<td>211 ₽</td>
+<td>14%</td>
+<td>53%</td>
+</tr>
+<tr>
+<td>Цена ниже на 10%</td>
+<td>205 ₽</td>
+<td>15%</td>
+<td>51%</td>
+</tr>
+</tbody>
+</table>
+<p>Практический ориентир: нормальная рентабельность — та, что переживает две таких неприятности сразу, покрывает долю постоянных расходов и оставляет деньги на следующую партию. У дешёвого быстрого товара и у дорогого медленного это будут разные проценты.</p>
+<h2>Какую цену поставить под нужную рентабельность</h2>
+<p>Формулу можно развернуть и найти цену. Сложите расходы в рублях на штуку: в примере на WB это 400 + 114 + 10 = 524 ₽. Затем сложите проценты от цены: 27 + 3 + 10 + 6 = 46%.</p>
+<ul>
+<li><strong>Под рентабельность продаж:</strong> рублёвые расходы / (1 − сумма процентов − цель). Для 20%: 524 / (1 − 0,46 − 0,20) ≈ 1 541 ₽.</li>
+<li><strong>Под ROI:</strong> (рублёвые расходы + желаемая прибыль) / (1 − сумма процентов). Для ROI 100% нужна прибыль 400 ₽: (524 + 400) / 0,54 ≈ 1 711 ₽.</li>
+</ul>
+<p>Для Ozon в том же примере цена под 15% рентабельности продаж — около 2 037 ₽. Купят ли по ней, формула не знает. Как проверять цену и не уйти в минус на акциях, описано в статье <a href="/stati/cenoobrazovanie-na-marketplejsah/">Ценообразование на маркетплейсах</a>.</p>
+<h2>Почему процент в кабинете не совпадает с вашим</h2>
+<p><strong>Wildberries.</strong> ROI в отчёте «Юнит-экономика» — это маржинальность в рублях, делённая на услуги WB, связанные с продажей. Не на закупку. Хранение, приёмка и удержания в расчёт не входят, пока вы не включите «Учитывать дополнительные траты». Без внесённой себестоимости WB сам предупреждает: «высокомаржинальный» товар может оказаться убыточным. Отчёт доступен с подпиской «Джем» на тарифах «Продвинутый» и «Премиальный».</p>
+<p><strong>Ozon.</strong> С 1 декабря 2026 года баллы за скидки отменили, и дополнительная скидка учитывается прямо в вознаграждении. Итоговую плату по заказу видно в «Финансы → Экономика магазина» (<a href="https://selsup.ru/blog/ozon-plata-za-prodazhu-dekabr-2026/" target="_blank" rel="noopener">SelSup</a>). По пересказу <a href="https://restata.ru/blog/ozon-otmenyaet-bally-za-skidki-s-1-dekabrya-chto-izmenitsya-dlya-prodavca" target="_blank" rel="noopener">Restata</a>, скидка Ozon вычитается из комиссии, поэтому процент комиссии у одного товара может меняться от заказа к заказу. Наш пример посчитан без такой скидки. Как теперь устроена маржинальность в разделе цен, уточните в базе знаний Ozon, а для решений берите закрытые заказы.</p>
+<h2>Что пишут о рентабельности в чатах селлеров</h2>
+<p>Мы читаем больше 200 Telegram-чатов селлеров. С 22 сентября по 22 декабря 2026 года там задали 32 301 разный вопрос. Слово «рентабельность» и похожие встретились в 6, ROI — в 3, маржа и маржинальность — в 97. То есть селлеры чаще говорят «маржа», даже когда спрашивают про чистую прибыль или окупаемость закупки.</p>
+<p>Что болит:</p>
+<ul>
+<li><strong>Маржа на Ozon поехала 1 декабря.</strong> С 1 по 18 декабря нашлось 12 сообщений от 10 человек о непонятной марже в кабинете. У одного вместо 15–17% кабинет показал −20%, у другого процент, наоборот, вырос на 14. Объяснения в ответах расходятся.</li>
+<li><strong>Наценка ×10 не спасла.</strong> Себестоимость 60 ₽, цена 600 ₽, покупатель заплатил 210 ₽, селлеру, по его словам, пришло 80–90 ₽. Остаётся 20–30 ₽ до рекламы и налога. Если считать налог 6% с 210 ₽, это уже 7–17 ₽, и любая заметная реклама уводит продажу в минус.</li>
+<li><strong>«Какая маржа считается нормальной?»</strong> Спросили 21 декабря. В ответах — что норматива нет, а один участник назвал свой ROI: от 20 до 600% в зависимости от категории. Такой разброс показывает, что чужой процент своим расчётом не станет.</li>
+</ul>
+<p>Это рассказы участников, их отчётов мы не видели.</p>
+<h2>Как поручить расчёт рентабельности ИИ</h2>
+<ul>
+<li><strong>Таблица без программиста.</strong> Дайте нейросети список расходов из примера и попросите формулы для трёх столбцов: рентабельность продаж, ROI и ROI в пересчёте на год. Проверьте на наших цифрах: должно выйти 19%, 72% и, при обороте 120 дней, около 217%.</li>
+<li><strong>Разбор выгрузки.</strong> Загрузите отчёт за закрытый месяц и таблицу себестоимости. Попросите собрать расходы по артикулам формулами или кодом, а не «в уме». Два-три артикула пересчитайте руками.</li>
+<li><strong>Еженедельный сигнал.</strong> Я собираю ИИ-агентов на Claude и подключаю ИИ к кабинету Ozon через API: программа забирает данные без ручных выгрузок. Такому агенту можно поручить присылать в Telegram товары, у которых рентабельность упала ниже вашего порога, с причиной: реклама, выкуп или комиссия.</li>
+</ul>
+<p>Чего ИИ не сделает: не узнает закупочную цену, если вы её не дали, не вспомнит сегодняшний тариф и не решит за вас, выводить ли товар. Бесплатно всё это считается и в обычной Google Таблице, автоматизация экономит только время на сбор цифр.</p>
+<aside class="st-kurs"><p class="st-kurs-t">Курс «ИИ для селлеров»</p><p>Если хочется не читать про ИИ, а настроить его под свой магазин, — у меня есть курс для владельцев магазинов на Wildberries и Ozon. Без программирования, по шагам: подключаем ИИ к данным вашего кабинета и разбираем задачи вроде той, что в этой статье.</p><p><a class="btn" href="/kurs/">Подробнее о курсе</a></p></aside>
+<h2>Частые вопросы</h2>
+<p><strong>Чем рентабельность отличается от маржи?</strong>
+Маржа — деньги или процент, которые остаются с продажи одной штуки. Рентабельность сравнивает прибыль с выбранной базой: выручкой, закупкой или всеми затратами. Если делить на цену и вычесть одни и те же расходы, маржинальность и рентабельность продаж совпадут.</p>
+<p><strong>Рентабельность товара может быть больше 100%?</strong>
+ROI — да: купили за 100 ₽, заработали 150 ₽ чистыми, получилось 150%. Рентабельность продаж — нет, прибыль не бывает больше цены.</p>
+<p><strong>Какую минимальную маржу или ROI закладывать под Ozon?</strong>
+Общего минимума нет. Посчитайте ROI за один оборот и сравните с ценой денег за тот же срок. Потом проверьте, останется ли плюс при цене ниже на 10% и рекламе дороже в полтора раза.</p>
+<p><strong>Как посчитать рентабельность, если Ozon показывает странную маржу?</strong>
+Возьмите закрытые заказы в «Финансы → Экономика магазина». Из денег, начисленных после всех услуг, вычтите рекламу, если она ещё не учтена, налог и себестоимость. Прибыль разделите на цену или на себестоимость.</p>
+<p><strong>Нужно ли считать каждый товар, если магазин в плюсе?</strong>
+Да. Прибыльные артикулы легко прячут убыточные. Считайте средние цифры по артикулу за закрытый месяц, а не каждую отдельную продажу.</p>
+<h2>Об авторе</h2>
+<p>Я Роман Воробьёв, 8 лет продаю на Wildberries и Ozon, собираю ИИ-агентов на Claude и подключаю ИИ к кабинету Ozon через API. Такие расчёты разбираем в клубе селлеров «СИИстема» (aiseller.space). С нуля — вводный курс «ИИ для селлеров» (aiseller.space/kurs).</p>
+<h2>Читайте также</h2>
+<ul>
+<li><a href="/stati/marzhinalnost-tovara/">Маржинальность товара на маркетплейсе: формула и пример расчёта</a></li>
+<li><a href="/stati/prognoz-prodazh/">Прогноз продаж на маркетплейсе: формула и расчёт закупки</a></li>
+<li><a href="/stati/tochka-bezubytochnosti/">Точка безубыточности: формула и расчёт для селлера WB и Ozon</a></li>
+<li><a href="/stati/chestnyj-znak-marketplejs/">Честный знак на маркетплейсе: 6 шагов с нуля для WB и Ozon</a></li>
+</ul>
+<h2>Источники</h2>
+<p>Дата проверки — 23.12.2026. Справка WB сверена по копии от 15.10.2026, тарифы Ozon — по сверке 19.10.2026.</p>
+<ul>
+<li>Отчёт «Юнит-экономика», справочный центр WB, правка 27.08.2026 — <a href="https://seller.wildberries.ru/instructions/ru/ru/material/unit-economy-report" target="_blank" rel="noopener">https://seller.wildberries.ru/instructions/ru/ru/material/unit-economy-report</a></li>
+<li>Доставка: виды и расчёт стоимости, справочный центр WB, правка 13.10.2026 — <a href="https://seller.wildberries.ru/instructions/ru/ru/material/logistics-types-and-cost-calculation" target="_blank" rel="noopener">https://seller.wildberries.ru/instructions/ru/ru/material/logistics-types-and-cost-calculation</a></li>
+<li>Как рассчитывается хранение товара на складе, справочный центр WB, правка 29.09.2026 — <a href="https://seller.wildberries.ru/instructions/ru/ru/material/storage-of-goods-in-a-warehouse" target="_blank" rel="noopener">https://seller.wildberries.ru/instructions/ru/ru/material/storage-of-goods-in-a-warehouse</a></li>
+<li>Среднеотраслевые показатели рентабельности за 2025 год, информация ФНС от 05.05.2026 — <a href="https://www.garant.ru/products/ipo/prime/doc/414073177/" target="_blank" rel="noopener">https://www.garant.ru/products/ipo/prime/doc/414073177/</a></li>
+<li>Приказ ФНС от 30.05.2007 № ММ-3-06/333@, приложение 4: показатели по отраслям и способ расчёта — <a href="https://legalacts.ru/doc/prikaz-fns-rf-ot-30052007-n-mm-3-06333/" target="_blank" rel="noopener">https://legalacts.ru/doc/prikaz-fns-rf-ot-30052007-n-mm-3-06333/</a></li>
+<li>Ключевая ставка, Банк России — <a href="https://www.cbr.ru/press/keypr/" target="_blank" rel="noopener">https://www.cbr.ru/press/keypr/</a></li>
+<li>Расходы на доставку до покупателя (FBS), база знаний Ozon — <a href="https://seller-edu.ozon.ru/libra/fbs/scheme-of-work/stoimost-dostavki-fbs" target="_blank" rel="noopener">https://seller-edu.ozon.ru/libra/fbs/scheme-of-work/stoimost-dostavki-fbs</a></li>
+<li>Плата за продажу на Ozon с 1 декабря 2026 года, SelSup — <a href="https://selsup.ru/blog/ozon-plata-za-prodazhu-dekabr-2026/" target="_blank" rel="noopener">https://selsup.ru/blog/ozon-plata-za-prodazhu-dekabr-2026/</a></li>
+<li>Ozon отменяет баллы за скидки с 1 декабря, Restata — <a href="https://restata.ru/blog/ozon-otmenyaet-bally-za-skidki-s-1-dekabrya-chto-izmenitsya-dlya-prodavca" target="_blank" rel="noopener">https://restata.ru/blog/ozon-otmenyaet-bally-za-skidki-s-1-dekabrya-chto-izmenitsya-dlya-prodavca</a></li>
+</ul></article></main>
+<footer class="ftr">
+  <div class="ftr-in">
+    <div class="ftr-links">
+      <a href="/stati/">Статьи</a>
+      <a href="/avtor/">Об авторе</a>
+      <a href="/kurs/">Курс «ИИ для селлеров»</a>
+      <a href="/">Сообщество «СИИстема»</a>
+      <a href="https://t.me/FirstonOzon" target="_blank" rel="noopener">Канал «Системный гуманИИст»</a>
+      <a href="https://t.me/sellersmafia" target="_blank" rel="noopener">Мафклуб предпринимателей</a>
+    </div>
+    <small>Роман Воробьёв · ИИ для селлеров маркетплейсов</small>
+  </div>
+</footer>
+</div>
+</body>
+</html>

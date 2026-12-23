@@ -1,0 +1,415 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Нейросеть для логотипа: сервисы, промпты, вектор и товарный знак</title>
+<meta name="description" content="Какая нейросеть нарисует логотип бренда для WB и Ozon, где бесплатный тариф запрещает продажи, готовые промпты, перевод в SVG и проверка перед Роспатентом.">
+<link rel="canonical" href="https://www.aiseller.space/stati/nejroset-dlya-logotipa/">
+<meta property="og:type" content="article">
+<meta property="og:url" content="https://www.aiseller.space/stati/nejroset-dlya-logotipa/">
+<meta property="og:title" content="Нейросеть для логотипа: сервисы, промпты, вектор и товарный знак">
+<meta property="og:description" content="Какая нейросеть нарисует логотип бренда для WB и Ozon, где бесплатный тариф запрещает продажи, готовые промпты, перевод в SVG и проверка перед Роспатентом.">
+<meta property="og:locale" content="ru_RU">
+<meta property="og:site_name" content="ИИ для селлеров маркетплейсов">
+<meta property="og:image" content="https://www.aiseller.space/stati/nejroset-dlya-logotipa/og.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="stylesheet" href="/fonts.css">
+<link rel="stylesheet" href="/style.css">
+<link rel="stylesheet" href="/stati/stati.css">
+<script type="application/ld+json">
+{
+ "@context": "https://schema.org",
+ "@graph": [
+  {
+   "@type": "Article",
+   "@id": "https://www.aiseller.space/stati/nejroset-dlya-logotipa/#article",
+   "headline": "Нейросеть для логотипа: сервисы, промпты, вектор и товарный знак",
+   "description": "Какая нейросеть нарисует логотип бренда для WB и Ozon, где бесплатный тариф запрещает продажи, готовые промпты, перевод в SVG и проверка перед Роспатентом.",
+   "inLanguage": "ru",
+   "url": "https://www.aiseller.space/stati/nejroset-dlya-logotipa/",
+   "mainEntityOfPage": "https://www.aiseller.space/stati/nejroset-dlya-logotipa/",
+   "image": "https://www.aiseller.space/stati/nejroset-dlya-logotipa/og.png",
+   "datePublished": "2026-12-24",
+   "dateModified": "2026-12-24",
+   "author": {
+    "@id": "https://www.aiseller.space/#roman"
+   },
+   "publisher": {
+    "@id": "https://www.aiseller.space/#roman"
+   },
+   "keywords": "нейросеть для логотипа",
+   "citation": [
+    "https://seller.wildberries.ru/instructions/ru/ru/material/how-to-create-brand",
+    "https://seller.wildberries.ru/instructions/ru/ru/material/seller-showcase-what-is-included",
+    "https://seller.wildberries.ru/instructions/ru/ru/material/brand-promotion",
+    "https://yandex.ru/support/marketplace/ru/assortment/create/main-fields/general",
+    "https://legalacts.ru/kodeks/GK-RF-chast-4/razdel-vii/glava-76/ss-2/1/statja-1483/",
+    "https://legalacts.ru/kodeks/GK-RF-chast-4/razdel-vii/glava-70/statja-1257/",
+    "https://pravo.ppt.ru/fz/243-fz-345711",
+    "https://www.recraft.ai/docs/plans-and-billing/commercial-rights-and-ownership.md",
+    "https://yandex.ru/legal/shedevrum_termsofuse",
+    "https://developers.sber.ru/docs/ru/policies/gigachat-agreement/individuals",
+    "https://openai.com/policies/row-terms-of-use/"
+   ]
+  },
+  {
+   "@type": "BreadcrumbList",
+   "itemListElement": [
+    {
+     "@type": "ListItem",
+     "position": 1,
+     "name": "Главная",
+     "item": "https://www.aiseller.space/"
+    },
+    {
+     "@type": "ListItem",
+     "position": 2,
+     "name": "Статьи",
+     "item": "https://www.aiseller.space/stati/"
+    },
+    {
+     "@type": "ListItem",
+     "position": 3,
+     "name": "Нейросеть для логотипа: сервисы, промпты, вектор и товарный знак",
+     "item": "https://www.aiseller.space/stati/nejroset-dlya-logotipa/"
+    }
+   ]
+  },
+  {
+   "@type": "Person",
+   "@id": "https://www.aiseller.space/#roman",
+   "name": "Роман Воробьёв",
+   "url": "https://www.aiseller.space/avtor/",
+   "jobTitle": "Селлер Ozon и Wildberries, внедряет ИИ для селлеров",
+   "knowsAbout": [
+    "Wildberries",
+    "Ozon",
+    "Яндекс Маркет",
+    "нейросети для селлеров",
+    "Seller API",
+    "ИИ-агенты",
+    "Telegram-боты"
+   ],
+   "sameAs": [
+    "https://t.me/FirstonOzon",
+    "https://t.me/sellersmafia"
+   ]
+  },
+  {
+   "@type": "FAQPage",
+   "mainEntity": [
+    {
+     "@type": "Question",
+     "name": "Какая нейросеть делает логотип сразу в векторе?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Recraft создаёт SVG напрямую, в Turbologo вектор есть с тарифа «Стандарт». Картинку из других нейросетей можно перевести в контуры в бесплатном Inkscape и потом почистить вручную."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "Можно ли сделать логотип нейросетью бесплатно и поставить на товар?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Зависит от условий сервиса. На бесплатном тарифе Recraft и в бесплатном режиме GigaChat API коммерческое использование не разрешено, в Шедевруме по общим условиям нужно согласование с Яндексом."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "Можно ли зарегистрировать логотип из нейросети как товарный знак?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "В статье 1483 ГК РФ запрета на знаки из нейросети нет. Заявку проверят на общих основаниях: отличает ли он товар, нет ли сходства с более ранними знаками, не нарушает ли он чужие права."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "Почему WB не принимает логотип бренда?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Сначала проверьте файл: нужен JPG 120 × 50 пикселей до 100 КБ. Если заявку отклонила модерация, причина видна в «Мои бренды → Заявки», по стрелке справа в строке."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "Нужен ли логотип, чтобы начать продавать на WB?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Чтобы создать свой бренд, логотип загрузить нужно. Регистрировать его как товарный знак для этого инструкция WB не требует."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "Защитит ли логотип на фото от копирования карточки?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Не остановит, но поможет показать, чья карточка. В чатах советуют логотип, зарегистрированный в Роспатенте, и сохранённые исходники фото."
+     }
+    }
+   ]
+  }
+ ]
+}
+</script>
+<!-- Yandex.Metrika counter -->
+<script type="text/javascript">
+(function(m,e,t,r,i,k,a){
+m[i]=m[i]||function(){(m[i].a=m[i].a||[]).push(arguments)};
+m[i].l=1*new Date();
+for (var j = 0; j < document.scripts.length; j++) {if (document.scripts[j].src === r) { return; }}
+k=e.createElement(t),a=e.getElementsByTagName(t)[0],k.async=1,k.src=r,a.parentNode.insertBefore(k,a)
+})(window, document,'script','https://mc.yandex.ru/metrika/tag.js?id=113669934', 'ym');
+
+ym(113669934, 'init', {ssr:true, webvisor:true, clickmap:true, ecommerce:"dataLayer", referrer: document.referrer, url: location.href, accurateTrackBounce:true, trackLinks:true});
+</script>
+<noscript><div><img src="https://mc.yandex.ru/watch/113669934" style="position:absolute; left:-9999px;" alt="" /></div></noscript>
+<!-- /Yandex.Metrika counter -->
+</head>
+<body>
+<div class="grid-bg"></div>
+<div class="layer">
+<header class="hdr">
+  <div class="hdr-in">
+    <a href="/" class="logo"><span class="dot"></span><span><span class="hl">ai</span>seller</span></a>
+    <nav class="nav">
+      <div class="only-wide"><div class="nav-links">
+        <a href="/stati/">Статьи</a><a href="/kurs/">Курс</a><a href="/">Сообщество</a>
+      </div></div>
+      <a href="/#napisat" class="btn btn-sm">Написать</a>
+    </nav>
+  </div>
+</header>
+<main class="st"><article class="st-in"><nav class="kroshki"><a href="/">Главная</a> / <a href="/stati/">Статьи</a></nav><p class="st-meta"><a href="/avtor/">Роман Воробьёв</a> · проверено 24.12.2026</p><h1>Нейросеть для логотипа: как сделать знак для бренда на WB и Ozon</h1>
+<p>Нейросеть для логотипа годится, чтобы за вечер получить десятки идей и выбрать направление. Готовый векторный файл SVG отдают не все: из проверенных сервисов это Recraft и Turbologo с тарифа «Стандарт». Картинку из Шедеврума, ГигаЧата или ChatGPT обычно приходится переводить в вектор отдельно. До печати на упаковке и подачи в Роспатент проверьте две вещи: разрешает ли ваш тариф коммерческое использование и нет ли похожего зарегистрированного знака.</p>
+<h2>Коротко</h2>
+<ul>
+<li>«Бесплатно» часто означает «не для продаж». Бесплатные режимы Recraft, Шедеврума и GigaChat API по их условиям не дают свободно использовать картинку в бизнесе.</li>
+<li>Для бренда на WB нужен JPG 120 × 50 пикселей до 100 КБ, для логотипа магазина — квадрат 600 × 600 (<a href="https://seller.wildberries.ru/instructions/ru/ru/material/how-to-create-brand" target="_blank" rel="noopener">справка WB</a>). Поэтому сразу делайте две версии: вытянутую и квадратную.</li>
+<li>Знак генерируйте без букв, а название набирайте шрифтом в редакторе. Так вы не зависите от ошибок нейросети в кириллице.</li>
+<li>Логотип из нейросети может стать товарным знаком, но похожую картинку сервис вправе выдать и другому человеку. Об этом прямо пишут OpenAI и Turbologo.</li>
+<li>Сохраняйте промпты, черновики, правки и условия сервиса на день генерации.</li>
+</ul>
+<h2>Какая нейросеть подойдёт для создания логотипа</h2>
+<p>Это сравнение не красоты картинок, а документов сервисов: какой файл вы получите и можно ли ставить его на товар. Условия проверены 23 декабря 2026 года.</p>
+<table>
+<thead>
+<tr>
+<th>Сервис</th>
+<th>Что с файлом</th>
+<th>Можно ли в бизнесе</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Recraft</td>
+<td>Рисует сразу в SVG, есть перевод PNG и JPG в вектор</td>
+<td>На бесплатном тарифе нельзя: картинки публичны и принадлежат сервису. На платном права ваши</td>
+</tr>
+<tr>
+<td>Turbologo</td>
+<td>С тарифа «Стандарт» — SVG, PDF и картинка с прозрачным фоном</td>
+<td>После оплаты. Полные коммерческие права заявлены с тарифа «Стандарт»</td>
+</tr>
+<tr>
+<td>Шедеврум</td>
+<td>Картинка, вектор в справке не упомянут</td>
+<td>По общим условиям — после согласования с Яндексом. В подписке «Про» обещано без согласования</td>
+</tr>
+<tr>
+<td>ГигаЧат</td>
+<td>Картинка</td>
+<td>По соглашению о GigaChat API права у пользователя, но бесплатный режим — только для личных некоммерческих целей. Условия самого чата проверьте отдельно</td>
+</tr>
+<tr>
+<td>ChatGPT</td>
+<td>Картинка</td>
+<td>По условиям OpenAI результат принадлежит вам. России в <a href="https://help.openai.com/en/articles/7947663-chatgpt-supported-countries" target="_blank" rel="noopener">списке поддерживаемых стран</a> нет</td>
+</tr>
+</tbody>
+</table>
+<p>По деньгам на декабрь 2026 года:</p>
+<ul>
+<li><strong>Recraft</strong> — младший тариф Basic стоит 12 долларов в месяц или 10 долларов при оплате за год (<a href="https://www.recraft.ai/docs/plans-and-billing/paid-plans" target="_blank" rel="noopener">документация</a>).</li>
+<li><strong>Turbologo</strong> — разовая оплата. «Стандарт» с вектором указан со скидкой по 39,99 и 59,99 евро: на странице есть выбор доступа на 3 месяца или на год, точную сумму смотрите перед оплатой (<a href="https://turbologo.ru/pricing" target="_blank" rel="noopener">тарифы</a>).</li>
+<li><strong>Шедеврум Про</strong> — 100 ₽ в месяц, нужна подписка Яндекс Плюс (<a href="https://yandex.ru/support/shedevrum/ru/pro" target="_blank" rel="noopener">справка</a>).</li>
+</ul>
+<p>Можно ли оплатить зарубежный сервис вашей картой, проверьте до начала работы. Обидно найти удачный знак и не суметь его выкупить.</p>
+<p><strong>Для типовой задачи:</strong> идеи ищите в том сервисе, который у вас уже есть. Финальный знак делайте там, где есть вектор и понятные права, или отдайте эскиз дизайнеру на отрисовку.</p>
+<h2>Нейросеть для логотипов бесплатно: где подвох</h2>
+<p>Нарисовать бесплатно можно, поставить на товар — не всегда. Что написано в условиях:</p>
+<ul>
+<li><strong>Recraft.</strong> Картинки бесплатного тарифа не лицензированы для коммерческого использования и остаются собственностью сервиса (<a href="https://www.recraft.ai/docs/plans-and-billing/commercial-rights-and-ownership.md" target="_blank" rel="noopener">правила о правах</a>). Права на платном тарифе даются на то, что создано во время подписки. Поэтому сначала оплатите, потом генерируйте финал.</li>
+<li><strong>Шедеврум.</strong> Пункт 3.3 <a href="https://yandex.ru/legal/shedevrum_termsofuse" target="_blank" rel="noopener">условий</a> требует согласовать коммерческое использование с Яндексом. Страница подписки «Про» обещает обратное, а в <a href="https://yandex.ru/support/shedevrum/ru/faq" target="_blank" rel="noopener">вопросах и ответах</a> сказано, что права на созданное принадлежат Яндексу. Для логотипа, который вы хотите регистрировать, получите письменный ответ поддержки.</li>
+<li><strong>ГигаЧат.</strong> По <a href="https://developers.sber.ru/docs/ru/policies/gigachat-agreement/individuals" target="_blank" rel="noopener">соглашению о GigaChat API для физлиц</a> бесплатный режим разрешён только в личных некоммерческих целях, а новые платные пакеты по нему с 1 ноября 2026 года не продают. Риски нарушения чужих прав тоже на вас. Если рисуете в обычном чате, а не через API, откройте условия самого чата: они могут отличаться.</li>
+</ul>
+<p>Честный бесплатный путь такой: в нейросети ищете идею, а сам знак рисуете с нуля в бесплатном редакторе Inkscape. Простая геометрическая форма и название хорошим шрифтом с лицензией для бизнеса — уже рабочий логотип для старта.</p>
+<h2>Промпты для логотипа: четыре заготовки</h2>
+<p>Сначала ответьте себе на три вопроса: что продаёте, кому и на чём знак будет стоять чаще всего. Для селлера это обычно бирка, пакет, коробка и крошечная картинка в приложении. Отсюда главное правило: простая форма, один-два цвета, без мелких деталей.</p>
+<p><strong>1. Идеи до картинок (для текстового ассистента).</strong></p>
+<blockquote>
+<p>Я продаю [товар] на Wildberries и Ozon, покупатель — [кто]. Бренд называется [название]. Предложи 10 идей простого знака. Для каждой: что изображено, почему это связано с брендом, чем отличается от типичных логотипов ниши. Отдельно перечисли штампы, которых лучше избегать.</p>
+</blockquote>
+<p><strong>2. Знак без текста.</strong></p>
+<blockquote>
+<p>Плоский векторный логотип, один символ: [идея]. Простая геометрия, толстые линии, один цвет на белом фоне, по центру, много воздуха. Без букв, без теней, без градиентов, без мокапа.</p>
+</blockquote>
+<p><strong>3. Серия вариантов.</strong></p>
+<blockquote>
+<p>Тот же символ, 4 варианта: контурный, сплошной, в круге, предельно упрощённый. Цвет и пропорции одинаковые, фон белый.</p>
+</blockquote>
+<p><strong>4. Проверка на мелкий размер.</strong> Загрузите картинку в ассистент, который понимает изображения:</p>
+<blockquote>
+<p>Представь этот знак высотой 50 пикселей и в чёрно-белой печати на бирке. Какие детали пропадут? Что убрать? На какие известные логотипы или персонажей он похож?</p>
+</blockquote>
+<p>Последний ответ — подсказка, а не проверка прав. Модель может не узнать похожий знак или придумать сходство.</p>
+<p>Чего в промпте быть не должно: «в стиле Nike», «как у Apple», имён персонажей и художников. Вы сами просите сходство, которое потом станет проблемой. Как составлять запросы для остальных картинок магазина, — в статье <a href="/stati/prompty-dlya-kartochki/">«Промпт для карточки товара»</a>.</p>
+<h2>Как довести картинку до векторного файла</h2>
+<p>PNG и JPG состоят из точек: увеличите для коробки — края поплывут. Вектор (SVG, PDF) хранит контуры и печатается в любом размере. Порядок такой:</p>
+<ol>
+<li><strong>Подготовьте исходник.</strong> Чистый белый фон, чёткие края, один цвет. Чем проще картинка, тем лучше перевод.</li>
+<li><strong>Переведите в контуры.</strong> В Recraft есть векторизатор. Бесплатный вариант — Inkscape: «Файл → Импорт», выделить картинку, затем «Контур → Векторизовать растр» (Path → Trace Bitmap, Shift+Alt+B). Для одноцветного знака начните с режима по порогу яркости (<a href="https://inkscape-manuals.readthedocs.io/en/latest/tracing-an-image.html" target="_blank" rel="noopener">руководство Inkscape</a>).</li>
+<li><strong>Почистите руками.</strong> Удалите лишние точки, выровняйте кривые, проверьте симметрию. Это же и ваш собственный вклад в рисунок.</li>
+<li><strong>Добавьте название шрифтом.</strong> Проверьте лицензию шрифта, потом переведите текст в кривые, чтобы в типографии он не подменился.</li>
+<li><strong>Проверьте, что вектор настоящий.</strong> Увеличьте файл в 10 раз. Если видны квадратики, внутри SVG лежит обычная картинка.</li>
+</ol>
+<p>Сохраните набор: цветная версия, чёрная, белая для тёмного фона, вытянутая и квадратная. Мастер-файл держите в SVG, остальное выгружайте из него.</p>
+<h2>Какой размер логотипа нужен для WB, Ozon и Маркета</h2>
+<table>
+<thead>
+<tr>
+<th>Где</th>
+<th>Требование</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>WB, бренд</td>
+<td>JPG, 120 × 50 px, до 100 КБ</td>
+</tr>
+<tr>
+<td>WB, логотип магазина</td>
+<td>600 × 600 px, до 1 МБ, JPG или PNG</td>
+</tr>
+<tr>
+<td>Яндекс Маркет, логотип бренда</td>
+<td>JPEG, JPG или PNG, прикладывают к обращению в поддержку при добавлении бренда (<a href="https://yandex.ru/support/marketplace/ru/assortment/create/main-fields/general" target="_blank" rel="noopener">справка</a>)</td>
+</tr>
+<tr>
+<td>Ozon</td>
+<td>уточните в базе знаний Ozon: сверить размеры с первоисточником не удалось</td>
+</tr>
+</tbody>
+</table>
+<p>Требования к логотипу магазина на WB — в <a href="https://seller.wildberries.ru/instructions/ru/ru/material/seller-showcase-what-is-included" target="_blank" rel="noopener">справке о «Витрине»</a>.</p>
+<p>Три момента по WB, которые легко упустить:</p>
+<ul>
+<li><strong>Логотип бренда в карточке виден не всем.</strong> Он появляется только с платной опцией «Продвижение бренда»: это +0,5–0,7% к комиссии в зависимости от срока (<a href="https://seller.wildberries.ru/instructions/ru/ru/material/brand-promotion" target="_blank" rel="noopener">справка WB</a>). Логотип магазина загружается бесплатно.</li>
+<li><strong>Логотип заменить можно, название — нет.</strong> В названии бренда меняется только регистр букв. Начинайте с имени, а не с картинки.</li>
+<li><strong>За нарушение юридических требований к логотипу</strong> WB может начислить штраф, а при повторе — заблокировать кабинет.</li>
+</ul>
+<p>В полосе 120 × 50 сложная эмблема превращается в пятно. Для этого поля лучше работает название крупными буквами, а знак оставьте для квадрата.</p>
+<h2>Что проверить перед регистрацией товарного знака</h2>
+<p>Отдельные правила Роспатента для логотипов из нейросети найти не удалось. Значит, смотрим на общие основания для отказа из <a href="https://legalacts.ru/kodeks/GK-RF-chast-4/razdel-vii/glava-76/ss-2/1/statja-1483/" target="_blank" rel="noopener">статьи 1483 ГК РФ</a>.</p>
+<p><strong>Различимость.</strong> Не регистрируют обозначения, которые не отличают ваш товар от чужих. Патентный поверенный Оксана Береснева <a href="https://finance.mail.ru/article/biznes-predupredili-o-riskah-logotipov-sozdannyh-ii-69234555/" target="_blank" rel="noopener">предупреждает</a>: обычная иконка, геометрическая фигура или распространённый символ могут не пройти. А по короткому запросу легко получить именно такое: листик для косметики, лапка для зоотоваров.</p>
+<p><strong>Сходство с чужим знаком.</strong> Откажут, если обозначение сходно до степени смешения с более ранним знаком на однородные товары. Проверяйте так:</p>
+<ol>
+<li>Загрузите картинку в «Поисковую платформу» Роспатента. Поиск по изображению там <a href="https://buh.ru/news/rospatent-zapustil-onlayn-servis-poiska-po-tovarnym-znakam.html" target="_blank" rel="noopener">бесплатный</a> и показывает визуально похожие знаки.</li>
+<li>Проверьте название в открытых реестрах ФИПС, в своих классах товаров.</li>
+<li>Прогоните картинку через поиск по изображениям в Яндексе и Google.</li>
+<li>Посмотрите бренды в своей категории на WB и Ozon.</li>
+<li>Перед оплатой пошлин покажите знак патентному поверенному. Пустой поиск не гарантирует регистрацию: свежую чужую заявку вы можете и не увидеть.</li>
+</ol>
+<p><strong>Чужие произведения.</strong> Та же статья защищает персонажей и произведения искусства, права на которые возникли раньше. Если нейросеть нарисовала «почти того самого» мишку, меняйте идею.</p>
+<p>Пошлины, сроки и выбор классов подробно разобраны в статье <a href="/stati/tovarnyj-znak-dlya-marketplejsa/">«Товарный знак для маркетплейса»</a>. Подавайте заявку на окончательный рисунок, а не на промежуточный.</p>
+<h2>Кому принадлежит логотип из нейросети</h2>
+<p>Здесь три разных вопроса, которые обычно смешивают.</p>
+<p><strong>Что разрешил сервис.</strong> Это условия вашего тарифа. OpenAI, например, передаёт пользователю права на результат, но предупреждает: он может быть не уникальным, и другие могут получить похожее (<a href="https://openai.com/policies/row-terms-of-use/" target="_blank" rel="noopener">условия</a>). У Turbologo в <a href="https://turbologo.ru/terms" target="_blank" rel="noopener">условиях</a> та же оговорка.</p>
+<p><strong>Есть ли авторское право.</strong> Автором по <a href="https://legalacts.ru/kodeks/GK-RF-chast-4/razdel-vii/glava-70/statja-1257/" target="_blank" rel="noopener">статье 1257 ГК РФ</a> признаётся гражданин, чьим творческим трудом создано произведение. Если вы написали одну фразу и скачали первый вариант, доказать свой творческий вклад будет трудно. Эскиз от руки, осмысленная доработка и сохранённые версии усиливают позицию, но гарантии не дают.</p>
+<p><strong>Есть ли товарный знак.</strong> Это отдельное право, оно появляется после регистрации. Поэтому для бренда, на который вы делаете ставку, свидетельство надёжнее спора об авторстве картинки.</p>
+<p>Скоро узнать условия станет проще. <a href="https://pravo.ppt.ru/fz/243-fz-345711" target="_blank" rel="noopener">Статья 10</a> закона об ИИ (№ 243-ФЗ от 26 июля 2026 года) обяжет тех, кто даёт доступ к большим фундаментальным моделям, сообщать пользователю, кому принадлежат права на результат. Норма заработает с 1 марта 2027 года.</p>
+<h2>Что спрашивают про логотипы в чатах селлеров</h2>
+<p>Мы читаем около 200 Telegram-чатов селлеров. С 22 сентября по 23 декабря 2026 года там нашлось всего 10 разных вопросов со словом «логотип». И ни одного о том, какой нейросетью его нарисовать. Селлеров волнует, что происходит с логотипом потом:</p>
+<ul>
+<li><strong>Копируют вместе с логотипом</strong> (3 вопроса). «Копируют карточку со всей инфографикой вместе с логотипом и наименованием компании». Картинка сама по себе копию не остановит. Что делать, — в статье <a href="/stati/klony-kartochek/">«Скопировали карточку товара на ВБ»</a>.</li>
+<li><strong>Чужие знаки и блокировки</strong> (3 вопроса). Например, как быть с чужим брендом на фото для Ozon: писать «совместимо с…» или замазывать логотип.</li>
+<li><strong>Остальное</strong> (4 вопроса): короба с логотипом другой площадки, знак «Честный знак» в карточке и логотип магазина, который после загрузки «обновляется на старый».</li>
+</ul>
+<p>В ответах попался и вредный совет: бренд на WB якобы не проходит из-за JPEG, нужен PNG с прозрачным фоном. Справка WB говорит обратное: для бренда принимают именно JPG. Другой участник назвал требования верно: JPG, 120 × 50, до 100 КБ.</p>
+<h2>Где ИИ и автоматизация помогают с логотипом, а где нет</h2>
+<p>Я собираю ИИ-агентов на Claude и на логотип смотрю как на цепочку мелких задач. Часть из них машине отдать можно.</p>
+<p><strong>Стоит отдать:</strong></p>
+<ul>
+<li>разбор ниши: какие цвета и символы у конкурентов уже примелькались;</li>
+<li>десятки черновых идей и быстрый отсев слабых;</li>
+<li>нарезку мастер-файла под размеры площадок: простой скрипт для этого ИИ напишет за вас;</li>
+<li>таблицу для архива: дата, сервис, тариф, промпт, версия файла, ссылка на условия;</li>
+<li>расстановку готового логотипа на инфографике. Сам файл накладывайте в редакторе, а не просите нейросеть перерисовать: она может исказить буквы. Подробнее — в статье <a href="/stati/nejroset-dlya-infografiki/">«Нейросеть для инфографики»</a>.</li>
+</ul>
+<p><strong>Оставьте человеку:</strong> выбор финального знака, чистку контуров, вывод о сходстве и подачу заявки. Фраза ассистента «такого логотипа не существует» ничего не доказывает.</p>
+<p>Если бренд пока в тесте, не тратьте на знак месяц. Сделайте простую чистую версию, проверьте название и продавайте. Вкладываться в сложный знак есть смысл, когда товар пошёл.</p>
+<aside class="st-kurs"><p class="st-kurs-t">Курс «ИИ для селлеров»</p><p>Если хочется не читать про ИИ, а настроить его под свой магазин, — у меня есть курс для владельцев магазинов на Wildberries и Ozon. Без программирования, по шагам: подключаем ИИ к данным вашего кабинета и разбираем задачи вроде той, что в этой статье.</p><p><a class="btn" href="/kurs/">Подробнее о курсе</a></p></aside>
+<h2>Частые вопросы</h2>
+<p><strong>Какая нейросеть делает логотип сразу в векторе?</strong>
+Recraft создаёт SVG напрямую, в Turbologo вектор есть с тарифа «Стандарт». Картинку из других нейросетей можно перевести в контуры в бесплатном Inkscape и потом почистить вручную.</p>
+<p><strong>Можно ли сделать логотип нейросетью бесплатно и поставить на товар?</strong>
+Зависит от условий сервиса. На бесплатном тарифе Recraft и в бесплатном режиме GigaChat API коммерческое использование не разрешено, в Шедевруме по общим условиям нужно согласование с Яндексом.</p>
+<p><strong>Можно ли зарегистрировать логотип из нейросети как товарный знак?</strong>
+В статье 1483 ГК РФ запрета на знаки из нейросети нет. Заявку проверят на общих основаниях: отличает ли он товар, нет ли сходства с более ранними знаками, не нарушает ли он чужие права.</p>
+<p><strong>Почему WB не принимает логотип бренда?</strong>
+Сначала проверьте файл: нужен JPG 120 × 50 пикселей до 100 КБ. Если заявку отклонила модерация, причина видна в «Мои бренды → Заявки», по стрелке справа в строке.</p>
+<p><strong>Нужен ли логотип, чтобы начать продавать на WB?</strong>
+Чтобы создать свой бренд, логотип загрузить нужно. Регистрировать его как товарный знак для этого инструкция WB не требует.</p>
+<p><strong>Защитит ли логотип на фото от копирования карточки?</strong>
+Не остановит, но поможет показать, чья карточка. В чатах советуют логотип, зарегистрированный в Роспатенте, и сохранённые исходники фото.</p>
+<h2>Об авторе</h2>
+<p>Я Роман Воробьёв, 8 лет продаю на Wildberries и Ozon, собираю ИИ-агентов на Claude и Telegram-ботов. Как применять нейросети в магазине без лишнего риска, разбираем в клубе селлеров «СИИстема» (aiseller.space). С нуля — вводный курс «ИИ для селлеров» (aiseller.space/kurs).</p>
+<h2>Читайте также</h2>
+<ul>
+<li><a href="/stati/nejroset-dlya-kartochek-tovara/">Нейросеть для карточек товара: что делает и где режет модерация</a></li>
+<li><a href="/stati/nejroset-dlya-infografiki/">Нейросеть для инфографики маркетплейсов: что работает в 2026</a></li>
+<li><a href="/stati/prompty-dlya-kartochki/">Промпт для карточки товара: шаблоны для WB и Ozon с примерами</a></li>
+<li><a href="/stati/analiz-konkurentov/">Анализ конкурентов на маркетплейсах: цены, отзывы, продажи</a></li>
+</ul>
+<h2>Источники</h2>
+<p>Дата проверки — 23.12.2026. Статья — не юридическая консультация.</p>
+<ul>
+<li>Как добавить бренд на Wildberries, справка WB, правка 23.07.2026 — <a href="https://seller.wildberries.ru/instructions/ru/ru/material/how-to-create-brand" target="_blank" rel="noopener">https://seller.wildberries.ru/instructions/ru/ru/material/how-to-create-brand</a></li>
+<li>Все инструменты «Витрины магазина», справка WB, правка 18.09.2026 — <a href="https://seller.wildberries.ru/instructions/ru/ru/material/seller-showcase-what-is-included" target="_blank" rel="noopener">https://seller.wildberries.ru/instructions/ru/ru/material/seller-showcase-what-is-included</a></li>
+<li>Продвижение бренда, справка WB, правка 07.08.2026 — <a href="https://seller.wildberries.ru/instructions/ru/ru/material/brand-promotion" target="_blank" rel="noopener">https://seller.wildberries.ru/instructions/ru/ru/material/brand-promotion</a></li>
+<li>Основные данные о товаре и добавление бренда, справка Яндекс Маркета — <a href="https://yandex.ru/support/marketplace/ru/assortment/create/main-fields/general" target="_blank" rel="noopener">https://yandex.ru/support/marketplace/ru/assortment/create/main-fields/general</a></li>
+<li>Статья 1483 ГК РФ, основания для отказа в регистрации товарного знака — <a href="https://legalacts.ru/kodeks/GK-RF-chast-4/razdel-vii/glava-76/ss-2/1/statja-1483/" target="_blank" rel="noopener">https://legalacts.ru/kodeks/GK-RF-chast-4/razdel-vii/glava-76/ss-2/1/statja-1483/</a></li>
+<li>Статья 1257 ГК РФ, автор произведения — <a href="https://legalacts.ru/kodeks/GK-RF-chast-4/razdel-vii/glava-70/statja-1257/" target="_blank" rel="noopener">https://legalacts.ru/kodeks/GK-RF-chast-4/razdel-vii/glava-70/statja-1257/</a></li>
+<li>Федеральный закон № 243-ФЗ от 26.07.2026 — <a href="https://pravo.ppt.ru/fz/243-fz-345711" target="_blank" rel="noopener">https://pravo.ppt.ru/fz/243-fz-345711</a></li>
+<li>Recraft: права и коммерческое использование — <a href="https://www.recraft.ai/docs/plans-and-billing/commercial-rights-and-ownership.md" target="_blank" rel="noopener">https://www.recraft.ai/docs/plans-and-billing/commercial-rights-and-ownership.md</a></li>
+<li>Recraft: платные тарифы — <a href="https://www.recraft.ai/docs/plans-and-billing/paid-plans" target="_blank" rel="noopener">https://www.recraft.ai/docs/plans-and-billing/paid-plans</a></li>
+<li>Turbologo: тарифы — <a href="https://turbologo.ru/pricing" target="_blank" rel="noopener">https://turbologo.ru/pricing</a></li>
+<li>Turbologo: условия использования — <a href="https://turbologo.ru/terms" target="_blank" rel="noopener">https://turbologo.ru/terms</a></li>
+<li>Условия использования «Шедеврума», 10.04.2026 — <a href="https://yandex.ru/legal/shedevrum_termsofuse" target="_blank" rel="noopener">https://yandex.ru/legal/shedevrum_termsofuse</a></li>
+<li>«Шедеврум Про», справка Яндекса — <a href="https://yandex.ru/support/shedevrum/ru/pro" target="_blank" rel="noopener">https://yandex.ru/support/shedevrum/ru/pro</a></li>
+<li>Вопросы и ответы о «Шедевруме», справка Яндекса — <a href="https://yandex.ru/support/shedevrum/ru/faq" target="_blank" rel="noopener">https://yandex.ru/support/shedevrum/ru/faq</a></li>
+<li>Соглашение о GigaChat API для физлиц, 24.11.2026 — <a href="https://developers.sber.ru/docs/ru/policies/gigachat-agreement/individuals" target="_blank" rel="noopener">https://developers.sber.ru/docs/ru/policies/gigachat-agreement/individuals</a></li>
+<li>Условия использования OpenAI — <a href="https://openai.com/policies/row-terms-of-use/" target="_blank" rel="noopener">https://openai.com/policies/row-terms-of-use/</a></li>
+<li>Страны, где доступен ChatGPT, справка OpenAI — <a href="https://help.openai.com/en/articles/7947663-chatgpt-supported-countries" target="_blank" rel="noopener">https://help.openai.com/en/articles/7947663-chatgpt-supported-countries</a></li>
+<li>Inkscape: перевод картинки в контуры — <a href="https://inkscape-manuals.readthedocs.io/en/latest/tracing-an-image.html" target="_blank" rel="noopener">https://inkscape-manuals.readthedocs.io/en/latest/tracing-an-image.html</a></li>
+<li>Роспатент запустил поиск по товарным знакам, БУХ.1С, 12.12.2023 — <a href="https://buh.ru/news/rospatent-zapustil-onlayn-servis-poiska-po-tovarnym-znakam.html" target="_blank" rel="noopener">https://buh.ru/news/rospatent-zapustil-onlayn-servis-poiska-po-tovarnym-znakam.html</a></li>
+<li>Риски логотипов, созданных ИИ, Финансы Mail, 28.10.2026 — <a href="https://finance.mail.ru/article/biznes-predupredili-o-riskah-logotipov-sozdannyh-ii-69234555/" target="_blank" rel="noopener">https://finance.mail.ru/article/biznes-predupredili-o-riskah-logotipov-sozdannyh-ii-69234555/</a></li>
+</ul></article></main>
+<footer class="ftr">
+  <div class="ftr-in">
+    <div class="ftr-links">
+      <a href="/stati/">Статьи</a>
+      <a href="/avtor/">Об авторе</a>
+      <a href="/kurs/">Курс «ИИ для селлеров»</a>
+      <a href="/">Сообщество «СИИстема»</a>
+      <a href="https://t.me/FirstonOzon" target="_blank" rel="noopener">Канал «Системный гуманИИст»</a>
+      <a href="https://t.me/sellersmafia" target="_blank" rel="noopener">Мафклуб предпринимателей</a>
+    </div>
+    <small>Роман Воробьёв · ИИ для селлеров маркетплейсов</small>
+  </div>
+</footer>
+</div>
+</body>
+</html>
